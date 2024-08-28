@@ -1,0 +1,79 @@
+import React, { useState, useEffect } from 'react';
+import axios from 'axios';
+import './App.css';
+
+const RandomWordGenerator = () => {
+  const [word, setWord] = useState(null);
+
+  // Function to fetch a word from the backend API
+  const fetchWord = async (difficulty) => {
+    try {
+      const response = await axios.get(`http://127.0.0.1:8000/api/v1/random_word/${difficulty}`);
+      setWord(response.data);
+    } catch (error) {
+      console.error('Error fetching word:', error);
+    }
+  };
+
+  // Function to handle keypress events
+  const handleKeyPress = (event) => {
+    const difficulty = parseInt(event.key, 10);
+    if (difficulty >= 1 && difficulty <= 5) {
+      fetchWord(difficulty);
+    }
+  };
+
+  // Function to generate random stars
+  const generateStars = () => {
+    const starContainer = document.getElementById('background-container');
+    for (let i = 0; i < 100; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.top = `${Math.random() * 100}vh`;
+      star.style.left = `${Math.random() * 100}vw`;
+      star.style.width = `${Math.random() * 6 + 4}px`; // Random size between 4px and 10px
+      star.style.height = star.style.width;
+      star.style.animationDuration = `${Math.random() * 2 + 1}s`; // Random animation duration
+      starContainer.appendChild(star);
+    }
+  };
+
+  // Attach the keypress event listener and generate stars when the component mounts
+  useEffect(() => {
+    window.addEventListener('keypress', handleKeyPress);
+    generateStars();
+
+    // Cleanup the event listener when the component unmounts
+    return () => {
+      window.removeEventListener('keypress', handleKeyPress);
+    };
+  }, []);
+
+  return (
+    <div id="background-container">
+      <div className="header">
+        <img src="D:/Logo.jpg" alt="Logo 1" />
+        <img src="D:/logo2.jpg" alt="Logo 2" />
+      </div>
+
+      <div id="content-container">
+        {word ? (
+          <>
+            <div id="word-container">
+              {word.word}
+            </div>
+            <div id="details-container">
+              <p><strong>Meaning:</strong> {word.meaning}</p>
+              <p><strong>Sentence:</strong> {word.sentence}</p>
+              <p><strong>Origin:</strong> {word.origin}</p>
+            </div>
+          </>
+        ) : (
+          <div id="word-container">Press a number key (1-5) to fetch a word of that difficulty level.</div>
+        )}
+      </div>
+    </div>
+  );
+};
+
+export default RandomWordGenerator;

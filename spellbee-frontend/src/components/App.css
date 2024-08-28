@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif; /* Sleek and modern font */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+  background: #000;
+}
+
+#background-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.header {
+  position: fixed;
+  top: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  z-index: 2;
+}
+
+.header img {
+  max-width: 100px;
+  height: auto;
+}
+
+#content-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  text-align: center;
+}
+
+#word-container {
+  font-size: 6rem;
+  font-weight: bold;
+  color: #ffd700; /* Dark Slate Gray for the word */
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em; /* Increase letter spacing for a clean look */
+  animation: glow 2s infinite alternate ease-in-out; /* Add the bubble glow animation */
+}
+
+@keyframes glow {
+  0% {
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.6), 
+                 0 0 20px rgba(255, 215, 0, 0.4), 
+                 0 0 30px rgba(255, 215, 0, 0.2); /* Soft initial glow */
+  }
+  100% {
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8), 
+                 0 0 40px rgba(255, 215, 0, 0.6), 
+                 0 0 60px rgba(255, 215, 0, 0.4); /* Stronger glow at peak */
+  }
+}
+
+#details-container {
+  font-size: 1.3rem; /* Slightly smaller size */
+  color: #cccccc; /* Light gray for contrast */
+  text-align: left; /* Align text to the left */
+  max-width: 80%; /* Limit the width for better readability */
+  margin-top: 20px; /* Add some spacing from the word */
+  line-height: 1.6; /* Increase line height for better readability */
+}
+
+#details-container p {
+  margin: 10px 0;
+}
+
+
+#details-container {
+  font-size: 1.8rem;
+  color: #ecf0f1;
+  text-align: center;
+}
+
+#details-container p {
+  margin: 10px 0;
+}
+
+.star {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6); /* Lower opacity for dimmer stars */
+  opacity: 0.6; /* Decrease the overall opacity */
+  animation: twinkle 3s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 0.4; }
+}
