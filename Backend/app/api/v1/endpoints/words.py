@@ -16,6 +16,14 @@ def fetch_random_word(table_class, db: Session):
         return word
     return None  # No more unused words available
 
+@router.post("/reset_words")
+def reset_words(db: Session = Depends(get_db)):
+    sheets = [WordsSheet1, WordsSheet2, WordsSheet3, WordsSheet4, WordsSheet5]
+    for sheet in sheets:
+        db.query(sheet).update({"used": False})
+    db.commit()
+    return {"message": "All words have been reset."}
+
 # Endpoint to get a random word from a specific difficulty level
 @router.get("/random_word/{difficulty}")
 def get_random_word(difficulty: int, db: Session = Depends(get_db)):

@@ -1,7 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
 
 body {
-  font-family: 'Poppins', sans-serif; /* Sleek and modern font */
+  font-family: 'Montserrat', sans-serif;
   margin: 0;
   padding: 0;
   display: flex;
@@ -65,9 +65,9 @@ body {
                  0 0 30px rgba(255, 215, 0, 0.2); /* Soft initial glow */
   }
   100% {
-    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8), 
-                 0 0 40px rgba(255, 215, 0, 0.6), 
-                 0 0 60px rgba(255, 215, 0, 0.4); /* Stronger glow at peak */
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.6), 
+                 0 0 40px rgba(255, 215, 0, 0.4), 
+                 0 0 60px rgba(255, 215, 0, 0.2); /* Stronger glow at peak */
   }
 }
 
@@ -99,7 +99,7 @@ body {
   position: absolute;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.6); /* Lower opacity for dimmer stars */
-  opacity: 0.6; /* Decrease the overall opacity */
+  opacity: 0.4; /* Decrease the overall opacity */
   animation: twinkle 3s infinite ease-in-out;
 }
 

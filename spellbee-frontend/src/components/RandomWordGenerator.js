@@ -15,11 +15,24 @@ const RandomWordGenerator = () => {
     }
   };
 
+  // Function to reset all words in the backend
+  const resetWords = async () => {
+    try {
+      const response = await axios.post('http://127.0.0.1:8000/api/v1/reset_words');
+      console.log(response.data.message);
+      setWord(null); // Clear the current word display
+    } catch (error) {
+      console.error('Error resetting words:', error);
+    }
+  };
+
   // Function to handle keypress events
   const handleKeyPress = (event) => {
     const difficulty = parseInt(event.key, 10);
     if (difficulty >= 1 && difficulty <= 5) {
       fetchWord(difficulty);
+    } else if (event.key.toLowerCase() === 'r') {
+      resetWords();
     }
   };
 
@@ -69,7 +82,7 @@ const RandomWordGenerator = () => {
             </div>
           </>
         ) : (
-          <div id="word-container">Press a number key (1-5) to fetch a word of that difficulty level.</div>
+          <div id="word-container">AHLIS SpellBee</div>
         )}
       </div>
     </div>
