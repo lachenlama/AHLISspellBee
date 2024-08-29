@@ -6,6 +6,7 @@ class WordsSheet1(Base):
 
     serial_no = Column(Integer, primary_key=True, unique=True, index=True)
     word = Column(String, index=True, nullable=False)
+    part_of_speech = Column(String)
     meaning = Column(Text, nullable=False)
     origin = Column(Text, nullable=False)
     sentence = Column(Text, nullable=False)
@@ -16,6 +17,7 @@ class WordsSheet2(Base):
 
     serial_no = Column(Integer, primary_key=True, unique=True, index=True)
     word = Column(String, index=True, nullable=False)
+    part_of_speech = Column(String)
     meaning = Column(Text, nullable=False)
     origin = Column(Text, nullable=False)
     sentence = Column(Text, nullable=False)
@@ -26,6 +28,7 @@ class WordsSheet3(Base):
 
     serial_no = Column(Integer, primary_key=True, unique=True, index=True)
     word = Column(String, index=True, nullable=False)
+    part_of_speech = Column(String)
     meaning = Column(Text, nullable=False)
     origin = Column(Text, nullable=False)
     sentence = Column(Text, nullable=False)
@@ -36,6 +39,7 @@ class WordsSheet4(Base):
 
     serial_no = Column(Integer, primary_key=True, unique=True, index=True)
     word = Column(String, index=True, nullable=False)
+    part_of_speech = Column(String)
     meaning = Column(Text, nullable=False)
     origin = Column(Text, nullable=False)
     sentence = Column(Text, nullable=False)
@@ -46,6 +50,7 @@ class WordsSheet5(Base):
 
     serial_no = Column(Integer, primary_key=True, unique=True, index=True)
     word = Column(String, index=True, nullable=False)
+    part_of_speech = Column(String)
     meaning = Column(Text, nullable=False)
     origin = Column(Text, nullable=False)
     sentence = Column(Text, nullable=False)
