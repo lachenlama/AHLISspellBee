@@ -1,17 +1,19 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css';
-import AHLISLOGO from "../assets/AHLISLOGO.png"
-import SHSLOGO from "../assets/SHSLOGO.png"
+import AHLISLOGO from "../assets/AHLISLOGO.png";
+import SHSLOGO from "../assets/SHSLOGO.png";
 
 const RandomWordGenerator = () => {
   const [word, setWord] = useState(null);
+  const [showLogos, setShowLogos] = useState(true); // State to control logo visibility
 
   // Function to fetch a word from the backend API
   const fetchWord = async (difficulty) => {
     try {
       const response = await axios.get(`http://127.0.0.1:8000/api/v1/random_word/${difficulty}`);
       setWord(response.data);
+      setShowLogos(false); // Hide logos when a word is fetched
     } catch (error) {
       console.error('Error fetching word:', error);
     }
@@ -23,6 +25,7 @@ const RandomWordGenerator = () => {
       const response = await axios.post('http://127.0.0.1:8000/api/v1/reset_words');
       console.log(response.data.message);
       setWord(null); // Clear the current word display
+      setShowLogos(true); // Show logos when reset
     } catch (error) {
       console.error('Error resetting words:', error);
     }
@@ -35,6 +38,9 @@ const RandomWordGenerator = () => {
       fetchWord(difficulty);
     } else if (event.key.toLowerCase() === 'r') {
       resetWords();
+    } else if (event.key.toLowerCase() === 'b') {
+      setWord(null); // Clear the word
+      setShowLogos(true); // Show logos when 'b' is pressed
     }
   };
 
@@ -66,10 +72,12 @@ const RandomWordGenerator = () => {
 
   return (
     <div id="background-container">
-      <div className="header">
-        <img src={AHLISLOGO} alt="Logo 1" />
-        <img src={SHSLOGO} alt="Logo 2" />
-      </div>
+      {showLogos && ( // Only show logos when `showLogos` is true
+        <div className="header">
+          <img src={AHLISLOGO} alt="Logo 1" />
+          <img src={SHSLOGO} alt="Logo 2" />
+        </div>
+      )}
 
       <div id="content-container">
         {word ? (
@@ -85,7 +93,7 @@ const RandomWordGenerator = () => {
             </div>
           </>
         ) : (
-          <div id="word-container">AHLIS SpellBee</div>
+          <div id="word-container">AHLIS SPELLBEE</div>
         )}
       </div>
     </div>
