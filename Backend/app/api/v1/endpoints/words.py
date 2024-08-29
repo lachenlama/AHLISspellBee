@@ -43,6 +43,7 @@ def get_random_word(difficulty: int, db: Session = Depends(get_db)):
     if word:
         return {
             "word": word.word,
+            "part_of_speech": word.part_of_speech,
             "meaning": word.meaning,
             "sentence": word.sentence,
             "origin": word.origin

@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css';
+import AHLISLOGO from "../assets/AHLISLOGO.png"
+import SHSLOGO from "../assets/SHSLOGO.png"
 
 const RandomWordGenerator = () => {
   const [word, setWord] = useState(null);
@@ -65,8 +67,8 @@ const RandomWordGenerator = () => {
   return (
     <div id="background-container">
       <div className="header">
-        <img src="D:/Logo.jpg" alt="Logo 1" />
-        <img src="D:/logo2.jpg" alt="Logo 2" />
+        <img src={AHLISLOGO} alt="Logo 1" />
+        <img src={SHSLOGO} alt="Logo 2" />
       </div>
 
       <div id="content-container">
@@ -76,6 +78,7 @@ const RandomWordGenerator = () => {
               {word.word}
             </div>
             <div id="details-container">
+              <p><strong>Part of Speech:</strong> {word.part_of_speech}</p>
               <p><strong>Meaning:</strong> {word.meaning}</p>
               <p><strong>Sentence:</strong> {word.sentence}</p>
               <p><strong>Origin:</strong> {word.origin}</p>
