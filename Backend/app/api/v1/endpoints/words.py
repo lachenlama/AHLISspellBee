@@ -50,3 +50,23 @@ def get_random_word(difficulty: int, db: Session = Depends(get_db)):
         }
     else:
         raise HTTPException(status_code=404, detail="No more unused words available in this sheet.")
+    
+    # In your FastAPI backend (words.py)
+
+@router.get("/remaining_words/{difficulty}")
+def get_remaining_words(difficulty: int, db: Session = Depends(get_db)):
+    if difficulty == 1:
+        remaining = db.query(WordsSheet1).filter_by(used=False).count()
+    elif difficulty == 2:
+        remaining = db.query(WordsSheet2).filter_by(used=False).count()
+    elif difficulty == 3:
+        remaining = db.query(WordsSheet3).filter_by(used=False).count()
+    elif difficulty == 4:
+        remaining = db.query(WordsSheet4).filter_by(used=False).count()
+    elif difficulty == 5:
+        remaining = db.query(WordsSheet5).filter_by(used=False).count()
+    else:
+        raise HTTPException(status_code=400, detail="Invalid difficulty level.")
+
+    return {"remaining": remaining}
+
