@@ -7,6 +7,8 @@ import SHSLOGO from "../assets/SHSLOGO.png";
 const RandomWordGenerator = () => {
   const [word, setWord] = useState(null);
   const [showLogos, setShowLogos] = useState(true); // State to control logo visibility
+  const [currentSheet, setCurrentSheet] = useState(null); // State to track the current sheet number
+  const [remainingWords, setRemainingWords] = useState(0); // State to track remaining unused words
 
   // Function to fetch a word from the backend API
   const fetchWord = async (difficulty) => {
@@ -14,6 +16,9 @@ const RandomWordGenerator = () => {
       const response = await axios.get(`http://127.0.0.1:8000/api/v1/random_word/${difficulty}`);
       setWord(response.data);
       setShowLogos(false); // Hide logos when a word is fetched
+      setCurrentSheet(difficulty); // Set the current sheet number
+      const remainingResponse = await axios.get(`http://127.0.0.1:8000/api/v1/remaining_words/${difficulty}`);
+      setRemainingWords(remainingResponse.data.remaining); // Set the number of remaining unused words
     } catch (error) {
       console.error('Error fetching word:', error);
     }
@@ -26,6 +31,8 @@ const RandomWordGenerator = () => {
       console.log(response.data.message);
       setWord(null); // Clear the current word display
       setShowLogos(true); // Show logos when reset
+      setCurrentSheet(null); // Reset sheet number
+      setRemainingWords(0); // Reset remaining words
     } catch (error) {
       console.error('Error resetting words:', error);
     }
@@ -93,9 +100,18 @@ const RandomWordGenerator = () => {
             </div>
           </>
         ) : (
-          <div id="word-container">AHLIS SPELLBEE</div>
+          <div id="initial-container">
+            <div id="initial-word-container">AHLIS SPELLBEE, 2024</div>
+            <div id="additional-text">VENUE - SACRED HEART SCHOOL, SILIGURI</div>
+            <div id="additional-text-2">Created by Swaroop Lama & Tushar Pradhan</div>
+          </div>
         )}
       </div>
+      {currentSheet && (
+        <div id="status-container">
+          <p>{currentSheet}|{remainingWords}</p>
+        </div>
+      )}
     </div>
   );
 };

@@ -86,6 +86,15 @@ body {
   margin: 10px 0;
 }
 
+#status-container {
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  font-size: 1.1rem;
+  color: #cccccc; /* Light gray for the status text */
+  z-index: 2;
+}
+
 .star {
   position: absolute;
   border-radius: 50%;
@@ -97,4 +106,41 @@ body {
 @keyframes twinkle {
   0%, 100% { opacity: 0.6; }
   50% { opacity: 0.4; }
+}
+
+#initial-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#initial-word-container {
+  font-size: 7rem; /* Larger font size for the initial screen */
+  font-weight: bold;
+  color: #ffd700; /* Bright gold for the word */
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em; /* Increase letter spacing for a clean look */
+  animation: glow 2s infinite alternate ease-in-out; /* Add the bubble glow animation */
+}
+
+#additional-text {
+  margin-top: 20px;
+  font-size: 3rem;
+  color: #cccccc; /* Light gray for the additional text */
+  max-width: 80%;
+  text-align: center;
+  line-height: 1.5;
+}
+
+#additional-text-2 {
+  position: absolute;
+  bottom: 20px; /* Adjust the value to control how far from the bottom the text appears */
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.5rem;
+  color: #cccccc; /* Light gray for the additional text */
+  max-width: 80%;
+  text-align: center;
+  line-height: 1.5;
 }
