@@ -3,12 +3,15 @@ import axios from 'axios';
 import './App.css';
 import AHLISLOGO from "../assets/AHLISLOGO.png";
 import SHSLOGO from "../assets/SHSLOGO.png";
+import errorSound from "../assets/Wrong.mp3";
 
 const RandomWordGenerator = () => {
   const [word, setWord] = useState(null);
   const [showLogos, setShowLogos] = useState(true); // State to control logo visibility
   const [currentSheet, setCurrentSheet] = useState(null); // State to track the current sheet number
   const [remainingWords, setRemainingWords] = useState(0); // State to track remaining unused words
+  const [isIncorrect, setIsIncorrect] = useState(false); // State to indicate incorrect spelling
+  const errorAudio = new Audio(errorSound);
 
   // Function to fetch a word from the backend API
   const fetchWord = async (difficulty) => {
@@ -19,6 +22,7 @@ const RandomWordGenerator = () => {
       setCurrentSheet(difficulty); // Set the current sheet number
       const remainingResponse = await axios.get(`http://127.0.0.1:8000/api/v1/remaining_words/${difficulty}`);
       setRemainingWords(remainingResponse.data.remaining); // Set the number of remaining unused words
+      setIsIncorrect(false); // Reset the incorrect state
     } catch (error) {
       console.error('Error fetching word:', error);
     }
@@ -33,6 +37,7 @@ const RandomWordGenerator = () => {
       setShowLogos(true); // Show logos when reset
       setCurrentSheet(null); // Reset sheet number
       setRemainingWords(0); // Reset remaining words
+      setIsIncorrect(false); // Reset the incorrect state
     } catch (error) {
       console.error('Error resetting words:', error);
     }
@@ -48,13 +53,19 @@ const RandomWordGenerator = () => {
     } else if (event.key.toLowerCase() === 'b') {
       setWord(null); // Clear the word
       setShowLogos(true); // Show logos when 'b' is pressed
+      setIsIncorrect(false); // Reset the incorrect state
+    } else if (event.key === ' ') {
+      setIsIncorrect(true); // Mark the word as incorrect
+      errorAudio.playbackRate = 1.5; // Set playback speed to 1.5x
+      errorAudio.currentTime = 0; // Reset to the start of the audio
+      errorAudio.play(); // Play the error sound
     }
   };
 
   // Function to generate random stars
   const generateStars = () => {
     const starContainer = document.getElementById('background-container');
-    for (let i = 0; i < 100; i++) {
+    for (let i = 0; i < 70; i++) {
       const star = document.createElement('div');
       star.className = 'star';
       star.style.top = `${Math.random() * 100}vh`;
@@ -89,10 +100,10 @@ const RandomWordGenerator = () => {
       <div id="content-container">
         {word ? (
           <>
-            <div id="word-container">
+            <div id="word-container" className={isIncorrect ? 'incorrect' : ''}>
               {word.word}
             </div>
-            <div id="details-container">
+            <div id="details-container" className={isIncorrect ? 'incorrect' : ''}>
               <p><strong>Part of Speech:</strong> {word.part_of_speech}</p>
               <p><strong>Meaning:</strong> {word.meaning}</p>
               <p><strong>Sentence:</strong> {word.sentence}</p>
