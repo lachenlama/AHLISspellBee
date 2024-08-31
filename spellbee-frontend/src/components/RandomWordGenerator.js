@@ -65,17 +65,25 @@ const RandomWordGenerator = () => {
   // Function to generate random stars
   const generateStars = () => {
     const starContainer = document.getElementById('background-container');
+    const starColors = {
+      left: '#A9A9A9', // Soft Silver
+      right: '#98FF98', // Light Blue
+    };
+  
     for (let i = 0; i < 70; i++) {
       const star = document.createElement('div');
+      const isLeftSide = Math.random() < 0.5;
       star.className = 'star';
       star.style.top = `${Math.random() * 100}vh`;
-      star.style.left = `${Math.random() * 100}vw`;
-      star.style.width = `${Math.random() * 6 + 4}px`; // Random size between 4px and 10px
+      star.style.left = `${isLeftSide ? Math.random() * 50 : 50 + Math.random() * 50}vw`;
+      star.style.width = `${Math.random() * 6 + 2}px`; // Random size between 2px and 8px
       star.style.height = star.style.width;
+      star.style.background = isLeftSide ? starColors.left : starColors.right;
       star.style.animationDuration = `${Math.random() * 2 + 1}s`; // Random animation duration
       starContainer.appendChild(star);
     }
   };
+  
 
   // Attach the keypress event listener and generate stars when the component mounts
   useEffect(() => {

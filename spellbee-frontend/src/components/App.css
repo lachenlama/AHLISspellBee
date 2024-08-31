@@ -8,10 +8,10 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  color: #fff;
+  color: #333;
   text-align: center;
   overflow: hidden;
-  background: #000;
+  background: linear-gradient(135deg, #eef2f3, #8e9eab); /* Modern gradient background */
 }
 
 #background-container {
@@ -20,7 +20,7 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  z-index: -1;
+  z-index: -1; /* Keep the stars in the background */
   overflow: hidden;
 }
 
@@ -31,14 +31,14 @@ body {
   display: flex;
   justify-content: space-between;
   padding: 0 20px;
-  z-index: 2;
+  z-index: 2; /* Ensure header is above stars */
 }
 
 .header img {
-  max-height: 200px;
-  width: auto; /* Maintain aspect ratio */
-  margin-right: 40px; /* Add a margin to move the right logo inward */
-  margin-left: 40px; /* Add a margin to move the left logo inward */
+  max-height: 120px;
+  width: auto;
+  margin: 0 20px;
+  filter: drop-shadow(0px 4px 6px rgba(0, 0, 0, 0.1)); /* Subtle shadow */
 }
 
 #content-container {
@@ -48,117 +48,173 @@ body {
   align-items: center;
   height: 100%;
   text-align: center;
+  z-index: 2; /* Ensure content is above stars */
 }
 
 #word-container {
-  font-size: 8rem;
+  font-size: 8rem; /* Increased font size */
   font-weight: bold;
-  color: #ffd700; /* Gold color for the word */
   margin-bottom: 30px;
   text-transform: uppercase;
-  letter-spacing: 0.15em; /* Increase letter spacing for a clean look */
-  animation: glow 2s infinite alternate ease-in-out; /* Add the bubble glow animation */
+  letter-spacing: 0.07em;
+  background: linear-gradient(145deg, #6A0572, #C90076, #FFD700); /* Gradient with additional color */
+  background-size: 200% 200%; /* Make the gradient larger than the text */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 6s ease infinite, rotatePulseAnimation 4s ease-in-out infinite; /* Combined gradient and rotation/pulse animation */
 }
 
-@keyframes glow {
+@keyframes gradientShift {
   0% {
-    text-shadow: 0 0 10px rgba(255, 215, 0, 0.6), 
-                 0 0 20px rgba(255, 215, 0, 0.4), 
-                 0 0 30px rgba(255, 215, 0, 0.2); /* Soft initial glow */
+    background-position: 0% 50%; /* Start position */
+  }
+  50% {
+    background-position: 100% 50%; /* Mid-point of the gradient shift */
   }
   100% {
-    text-shadow: 0 0 20px rgba(255, 215, 0, 0.6), 
-                 0 0 40px rgba(255, 215, 0, 0.4), 
-                 0 0 60px rgba(255, 215, 0, 0.2); /* Stronger glow at peak */
+    background-position: 0% 50%; /* End position (loop back) */
+  }
+}
+
+@keyframes rotatePulseAnimation {
+  0%, 100% {
+    transform: perspective(800px) rotateX(0deg) rotateY(0deg) scale(1); /* No rotation, normal size */
+  }
+  25% {
+    transform: perspective(800px) rotateX(3deg) rotateY(3deg) scale(1.02); /* Slight rotation and slight increase in size */
+  }
+  50% {
+    transform: perspective(800px) rotateX(0deg) rotateY(0deg) scale(1.05); /* Back to no rotation, slightly larger */
+  }
+  75% {
+    transform: perspective(800px) rotateX(-3deg) rotateY(-3deg) scale(1.02); /* Slight rotation in the opposite direction */
+  }
+}
+
+#word-container.incorrect {
+  background: none; /* Remove gradient */
+  -webkit-background-clip: initial;
+  -webkit-text-fill-color: initial;
+  color: #d9534f; /* Solid red color */
+  animation: shake 0.5s ease; /* Shake animation when incorrect */
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-10px);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+  75% {
+    transform: translateX(-10px);
   }
 }
 
 #details-container {
-  font-size: 1.3rem; /* Slightly smaller size */
-  color: #cccccc; /* Light gray for contrast */
-  text-align: left; /* Align text to the left */
-  max-width: 80%; /* Limit the width for better readability */
-  margin-top: 20px; /* Add some spacing from the word */
-  line-height: 1.6; /* Increase line height for better readability */
+  font-size: 1.8rem; /* Increased font size */
+  color: #555;
+  text-align: left;
+  max-width: 70%;
+  margin-top: 20px;
+  line-height: 2; /* Increase line height for readability */
+  z-index: 2; /* Ensure details are above stars */
+  animation: slideFadeAnimation 4s ease-in-out infinite; /* Add slide and fade animation */
 }
 
-#details-container p {
-  margin: 10px 0;
+@keyframes slideFadeAnimation {
+  0%, 100% {
+    opacity: 1;
+    transform: translateY(0); /* Start and end at normal position */
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(-10px); /* Slightly move up and fade out in the middle */
+  }
 }
 
-#word-container.incorrect,
-#details-container.incorrect {
-  color: red;
-  transition: color 0.5s ease;
+#word-container.incorrect + #details-container.incorrect {
+  color: #d9534f; /* Solid red color for details */
 }
-
-#word-container.incorrect {
-  text-shadow: 0 0 10px rgba(255, 0, 0, 0.8), 
-               0 0 20px rgba(255, 0, 0, 0.6), 
-               0 0 30px rgba(255, 0, 0, 0.4);
-}
-
-#details-container.incorrect {
-  text-shadow: 0 0 5px rgba(255, 0, 0, 0.8);
-}
-
 
 #status-container {
   position: fixed;
   bottom: 10px;
   left: 10px;
   font-size: 1.1rem;
-  color: #cccccc; /* Light gray for the status text */
-  z-index: 2;
-}
-
-.star {
-  position: absolute;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.6); /* Lower opacity for dimmer stars */
-  opacity: 0.4; /* Decrease the overall opacity */
-  animation: twinkle 3s infinite ease-in-out;
-}
-
-@keyframes twinkle {
-  0%, 100% { opacity: 0.6; }
-  50% { opacity: 0.4; }
+  color: #666;
+  z-index: 2; /* Ensure status is above stars */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
 }
 
 #initial-container {
   display: flex;
   flex-direction: column;
   align-items: center;
+  z-index: 2; /* Ensure initial content is above stars */
 }
 
 #initial-word-container {
-  font-size: 7rem; /* Larger font size for the initial screen */
+  font-size: 6rem;
   font-weight: bold;
-  color: #ffd700; /* Bright gold for the word */
   margin-bottom: 30px;
   text-transform: uppercase;
-  letter-spacing: 0.15em; /* Increase letter spacing for a clean look */
-  animation: glow 2s infinite alternate ease-in-out; /* Add the bubble glow animation */
+  letter-spacing: 0.05em;
+  background: linear-gradient(145deg, #6A0572, #C90076, #FFD700); /* Gradient with additional color */
+  background-size: 200% 200%; /* Make the gradient larger than the text */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 6s ease infinite, rotatePulseAnimation 4s ease-in-out infinite; /* Combined gradient and rotation/pulse animation */
+}
+
+#initial-word-container:hover {
+  transform: perspective(800px) rotateX(25deg) rotateY(15deg) translateZ(30px);
 }
 
 #additional-text {
   margin-top: 20px;
-  font-size: 3rem;
-  color: #cccccc; /* Light gray for the additional text */
+  font-size: 2rem;
+  color: #666;
   max-width: 80%;
   text-align: center;
   line-height: 1.5;
+  z-index: 2; /* Ensure additional text is above stars */
 }
 
 #additional-text-2 {
   position: absolute;
-  bottom: 20px; /* Adjust the value to control how far from the bottom the text appears */
+  bottom: 20px;
   left: 50%;
   transform: translateX(-50%);
-  font-size: 1.5rem;
-  color: #cccccc; /* Light gray for the additional text */
+  font-size: 1.2rem;
+  color: #666;
   max-width: 80%;
   text-align: center;
   line-height: 1.5;
+  z-index: 2; /* Ensure additional text is above stars */
 }
 
+.star {
+  position: absolute;
+  width: 3px; /* Slightly larger size */
+  height: 3px;
+  background: #ADD8E6; /* Light Blue color */
+  border-radius: 50%;
+  opacity: 0.8; /* Bright and noticeable */
+  z-index: -1; /* Ensure stars are behind everything */
+  animation: twinkle 3s infinite alternate ease-in-out;
+}
+
+@keyframes twinkle {
+  from {
+    transform: scale(0.8);
+    opacity: 0.8;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1.0; /* Fully visible at the peak of the twinkle */
+  }
+}
