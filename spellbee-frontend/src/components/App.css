@@ -8,11 +8,14 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  color: #333;
+  background-color: #393940;
+  opacity: 1.2;
   text-align: center;
   overflow: hidden;
-  background: linear-gradient(135deg, #eef2f3, #8e9eab); /* Modern gradient background */
+  background: radial-gradient(circle, transparent 20%, #9797a7 20%, #9797a7 80%, transparent 80%, transparent), radial-gradient(circle, transparent 20%, #9797a7 20%, #9797a7 80%, transparent 80%, transparent) 52.5px 52.5px, linear-gradient(#636596 4.2px, transparent 4.2px) 0 -2.1px, linear-gradient(90deg, #636596 4.2px, #9797a7 4.2px) -2.1px 0;
+  background-size: 105px 105px, 105px 105px, 52.5px 52.5px, 52.5px 52.5px;
 }
+
 
 #background-container {
   position: fixed;
@@ -177,7 +180,8 @@ body {
 #additional-text {
   margin-top: 20px;
   font-size: 2rem;
-  color: #666;
+  font-weight: bold;
+  color: #C90076;
   max-width: 80%;
   text-align: center;
   line-height: 1.5;
@@ -190,7 +194,8 @@ body {
   left: 50%;
   transform: translateX(-50%);
   font-size: 1.2rem;
-  color: #666;
+  font-style: italic;
+  color: #C90076;
   max-width: 80%;
   text-align: center;
   line-height: 1.5;
@@ -201,7 +206,7 @@ body {
   position: absolute;
   width: 3px; /* Slightly larger size */
   height: 3px;
-  background: #ADD8E6; /* Light Blue color */
+  background: #C90076; /* Light Blue color */
   border-radius: 50%;
   opacity: 0.8; /* Bright and noticeable */
   z-index: -1; /* Ensure stars are behind everything */
