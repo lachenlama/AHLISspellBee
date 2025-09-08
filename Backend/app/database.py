@@ -4,8 +4,7 @@ from sqlalchemy.orm import sessionmaker, Session
 import os
 
 # Set up the database connection string from environment variables or default
-DATABASE_URL = os.getenv('DATABASE_URL', 'postgresql://postgres:deepsource@localhost/SpellingBee')
-
+DATABASE_URL = os.getenv('DATABASE_URL', 'postgresql://postgres.lbxvymtuhzheyqtgbsna:8TPZRdKNVAe97RxK@aws-1-ap-south-1.pooler.supabase.com:6543/postgres?sslmode=require')
 # Create the SQLAlchemy engine and session factory
 engine = create_engine(DATABASE_URL)
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
