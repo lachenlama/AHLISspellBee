@@ -26,6 +26,7 @@ __pycache__/
 *.pyd
 *.db
 *.sqlite3
+.pyenv
 
 # VS Code settings
 .vscode/

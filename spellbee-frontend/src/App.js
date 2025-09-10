@@ -1,10 +1,10 @@
 import React from "react";
-import RandomWordGenerator from "./components/RandomWordGenerator";
+import EnhancedSpellBee from "./components/EnhancedSpellBee";
 
 function App() {
   return (
     <div>
-      <RandomWordGenerator />
+      <EnhancedSpellBee />
     </div>
   );
 }
