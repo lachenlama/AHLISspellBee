@@ -1,4 +1,4 @@
-SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
+ï»¿SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 4,"tacit, Adj.",L,understood or meant without being stated,The tacit understanding between the home team and the umpire deprived the visitors of a win.,FALSE
 5,"coup, N",Fr.,a sudden violent seizure of power from a government,Gen. Musharaff came to power after a military coup.,FALSE
 7,"valise, N",Fr.,a small travelling bag or suitcase,Mr. Poirot lost his valise at the airport.,FALSE
@@ -358,7 +358,7 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 1328,"patriarch, N",Gk.,male head of a family or tribe,The wise old patriarch's advice was heeded by all members of the tribe. ,
 1330,"zealous, Adj.",L,showing great energy or enthusiasm in pursuit of a cause or objective,He is a zealous supporter of animal rights. ,
 1332,"tequila, N",Mexican,a Mexican alcoholic spirit made from agave,It is unimaginable to visit Mexico and return without tasting a shot of tequila. ,
-1334,"tantrum, N",Unknown,"an uncontrolled outburst of anger and frustration, typically in a young child",He has temper tantrums if he cannot get his own way.,
+1334,"tantrum, N",Unknown,"anÂ uncontrolledÂ outburst of anger andÂ frustration, typically in a young child",He has temper tantrums if he cannot get his own way.,
 1335,"discrepancy, N",L,an illogical or surprising lack of similarity between two or more facts,There is a discrepancy between your account and his. ,
 1336,"intrigue, V/N",L,arouse the curiosity or interest of; fascinate; make secret plans to do something illicit,I was intrigued by your question. ,
 1338,"siphon, V/N",Gk.,"draw or transfer over a period of time, illegally or unfairly; a tube used to convey liquid upwards to a reservoir",He has been siphoning public money into his personal account. ,
@@ -419,11 +419,11 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 1624,"fallible, Adj.",L,capable of making mistakes or being wrong,"As humans, we are all fallible, prone to errors and misjudgments despite our best efforts.",
 1626,"expedite, V",L,make an action or process happen sooner or be accomplished more quickly,"To ensure the project stays on schedule, we need to expedite the approval process.",
 1627,"exonerate, V",L,(of an official body) clear someone from blame for a fault or wrongdoing,"The new evidence helped to exonerate the wrongly accused man, proving his innocence beyond doubt.",
-1632,"eulogy, N",Gk.,speech or piece of writing that praises someone or something highly,"She delivered a heartfelt eulogy at her grandmother’s funeral, sharing memories and celebrating her life.",
+1632,"eulogy, N",Gk.,speech or piece of writing that praises someone or something highly,"She delivered a heartfelt eulogy at her grandmotherâ€™s funeral, sharing memories and celebrating her life.",
 1637,"elucidate, V",L,make something clear; explain,The professor used diagrams and examples to elucidate the complex theory for his students.,
 1638,"effusive, Adj. ",L,"showing or expressing gratitude, pleasure, or approval in an unrestrained manner","She was effusive in her praise, thanking everyone for their hard work and dedication. ",
 1649,"contravene, V",L,"offend against the prohibition or order of a law, treaty or code of conduct",His position in the company was terminated when it was found that he had contravened the terms of the contract. ,
-1650,"conundrum, N",Unknown,a confusing and difficult problem or question,The team faced a conundrum when they realized that their plan wouldn’t work.,
+1650,"conundrum, N",Unknown,a confusing and difficult problem or question,The team faced a conundrum when they realized that their plan wouldnâ€™t work.,
 1655,"coterie, N",German,a small group of people with shared interests or tastes,He is surrounded by a coterie of friends and advisors. ,
 1656,"cumbersome, Adj.",English,large or heavy and difficult to carry or use; slow or complicated,The large and cumbersome equipment made it difficult to manoeuvre through the narrow corridor. ,
 1665,"squirm, V/N",English,"wriggle or twist the body from side to side, esp. as a result of nervousness or discomfort","The child squirmed in his seat, unable to sit still during the long lecture. ",
@@ -432,7 +432,7 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 1683,"archetype, N",Gk.,a typical example of a certain person or thing,The villainous character in the film served  as the archetype of greed and corruption.,
 1686,"aphelion, N",Gk.,"the point in the orbit of a planet, asteriod, or comet at which it is furthest from the sun","The Earth is farthest from the Sun at aphelion, which occurs once every year during summer in the Northern Hemisphere.",
 1687,"anorexia, N",Gk.,eating disorder in which people weigh less than is healthy,Her rigid dieting in order to control her weight caused her to suffer from anorexia. ,
-1692,"alleviate, V",L,"make suffering, deficiency or a problem less severe",The doctor prescribed medication to alleviate the patient’s pain.,
+1692,"alleviate, V",L,"make suffering, deficiency or a problem less severe",The doctor prescribed medication to alleviate the patientâ€™s pain.,
 1702,"abyss, N",Gk.,a deep or seemingly bottomless space; profound difference between people,"As I looked into the dark abyss below from the top of the cliff, I felt dizzy. ",
 1704,"abrasion, N",L,the process of scraping or wearing something away; an area damaged by scraping,I got some abrasions on my knee and elbow when I fell from my motorcycle. ,
 1707,"ruffian, N",Italian,a violent criminal or troublemaker,The town was plagued by a group of ruffians who roamed the streets causing disturbances and committing petty crimes.,

@@ -1,11 +1,11 @@
-SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
+ï»¿SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 1,"angst, N",German,strong feeling of anxiety about life in general,Teenagers often express their angst through music or poetry. ,FALSE
 2,"lynch, V",Unknown,kill someone believed to be guilty of a crime without a legal trial,It was a common practice to lynch horse thieves in the Wild West of America.,FALSE
 6,"rouge, N",Fr.,a red powder or cream used to colour the cheeks,The actors were given a coat of rouge before they entered the stage.,FALSE
 8,"augur, V",L,"to predict, to be a sign of what will happen in the future",The lack of interest to control pollution does not augur well for our planet.,FALSE
 9,"cache, N",Fr.,a hidden store of valuable or useful things; a temporary storage area in computing,The police found a cache of arms when they conducted a raid at the leader's house.,FALSE
 11,"cajole, V",Fr.,"to persuade someone gently or by flattery, often in a deceptive or tricky way",She tried to cajole her parents into letting her stay out late by complimenting them and promising to be responsible.,FALSE
-12,"inane, Adj.",L,"silly, pointless, or lacking sense or meaning",He made an inane remark that didn’t contribute to the meeting at all.,FALSE
+12,"inane, Adj.",L,"silly, pointless, or lacking sense or meaning",He made an inane remark that didnâ€™t contribute to the meeting at all.,FALSE
 14,"nuance, N",Fr.,"a very slight difference in meaning, sound, colour, tone, etc.",Tea tasters are paid a lot of money for they can accurately describe the nuances of flavour and fragrance. ,FALSE
 15,"cognac, N",Fr.,a high quality of brandy made in Cognac in France,The French diplomat's wedding overflew with caviar and cognac.,FALSE
 18,"averse, Adj.",L,strongly disliking or opposed to,The Principal was averse to the idea of declaring a holiday to celebrate our win.,FALSE
@@ -19,7 +19,7 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 38,"chalet, N",Old Fr.,"a wooden house or cottage, usually in the mountains, often used by vacationers",We stayed in a cozy chalet in the Alps during our winter holiday.,FALSE
 42,"azure, Adj.",Old Fr.,bright blue in colour,"Now that the monsoon has set in, it shall be very difficult to see an azure sky.",FALSE
 44,"cynic, N",Gk.,a person who believes people are motivated only by selfishness,He is such a cynic that he thinks that people who work for a charity must be stealing half the money they collect.,FALSE
-45,"naïve, Adj.",Fr.,"showing a lack of wisdom, experience or judgement; innocent or simple","If you believe that all politicians work for the welfare of society, then you are a bit too naïve.",FALSE
+45,"naÃ¯ve, Adj.",Fr.,"showing a lack of wisdom, experience or judgement; innocent or simple","If you believe that all politicians work for the welfare of society, then you are a bit too naÃ¯ve.",FALSE
 49,"odious, Adj.",L,"extremely unpleasant, repulsive, or deserving of hatred",The room was filled with an odious smell of rotting food.,FALSE
 63,"taut, Adj.",Unknown,pulled tight,His muscles appeared taut from the strain of the weights that he lifted.,FALSE
 64,"accrue, V",Old Fr.,"to grow, increase or accumulate over time",Interest will accrue over time if you invest your money wisely. ,FALSE
@@ -45,9 +45,9 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 153,"cortege, N",Italian,"a formal procession of people, especially for a funeral",The deceased leader's cortege snaked its way through the lanes of Delhi.,FALSE
 159,"lanyard, N",Old Fr.,"a cord worn around the neck, shoulder, or wrist to carry an ID card, keys, etc",He wore a lanyard with his office ID around his neck.,FALSE
 175,"reticent, Adj.",L,not revealing one's thoughts or feelings readily,The psychiatrist will probably find it difficult to treat reticent people.,FALSE
-178,"iniquity, N",L,the quality of being unjust or wrong; immoral or grossly unfair behavior,The ruler’s iniquity led to widespread suffering among his people.,FALSE
+178,"iniquity, N",L,the quality of being unjust or wrong; immoral or grossly unfair behavior,The rulerâ€™s iniquity led to widespread suffering among his people.,FALSE
 182,"paradigm, N",Gk.,"a typical example, model or pattern of something",Gandhiji was a paradigm of high principles of living.,FALSE
-185,"poignant, Adj.",Old Fr.,"evoking a keen sense of sadness, regret, or deep emotion; touching",The film’s ending was so poignant that many viewers cried.,FALSE
+185,"poignant, Adj.",Old Fr.,"evoking a keen sense of sadness, regret, or deep emotion; touching",The filmâ€™s ending was so poignant that many viewers cried.,FALSE
 187,"diaspora, N",Gk.,the dispersion of the Jews beyond Israel; the dispersion of any people from their homeland,"The Indian diaspora has created vibrant communities in countries like the United States, Canada, and the United Kingdom.",FALSE
 193,"sobriety, N",L,the state of being sober; not drunk,"Though the alcoholic made the statement in a state of sobriety, everyone thought he was drunk and refused to believe him.",FALSE
 197,"virtuoso, N",Italian,a person highly skilled in music or another art,"The pianist is a true virtuoso, capable of performing extremely difficult pieces flawlessly.",FALSE
@@ -86,7 +86,7 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 352,"iridescent, Adj.",L,showing bright colours that seem to change when seen from different angles,She was wearing iridescent ear-rings.,FALSE
 353,"geriatrics, N",Gk.,branch of medicine concerned with the health and care of old people,She specialised in geriatrics to help improve the quality of life for older patients. ,FALSE
 354,"cadaverous, Adj.",L,"like a corpse in being very pale, thin and bony","After days without food, he looked cadaverous and weak.",FALSE
-356,"asphyxiate, V",Gk.,deprive someone of oxygen; suffocate,Wearing a plastic bag over one’s head can asphyxiate a person.,FALSE
+356,"asphyxiate, V",Gk.,deprive someone of oxygen; suffocate,Wearing a plastic bag over oneâ€™s head can asphyxiate a person.,FALSE
 360,"colloquial, Adj.",L,used in ordinary conversation; not formal or literary,Colloquial words and phrases are generally not permitted in the formal study of language.,FALSE
 362,"ubiquitous, Adj.",L,"present, appearing or found everywhere",Smartphones have become ubiquitous in modern society.,FALSE
 365,"desiccate, V",L,remove the moisture from something; to dry out completely,"The hot sun desiccated the soil, leaving it cracked and barren.",FALSE
@@ -96,7 +96,7 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 379,"gargantuan, Adj.",Unknown,"enormous, extremely large",Climbing Mt. Everest is a gargantuan task.,FALSE
 382,"boisterous, Adj.",Unknown,"noisy, lively and high-spirited",The boisterous supporters enlivened the otherwise bland performance of the home team.,FALSE
 396,"sarcophagus, N",L,a stone coffin,The ancient Egyptian sarcophagus holds several mysteries.,FALSE
-408,"commiserate, V",L,to express sympathy for someone; to share in someone’s sorrow or disappointment,Friends and relatives gathered to commiserate the passing away of the great leader.,FALSE
+408,"commiserate, V",L,to express sympathy for someone; to share in someoneâ€™s sorrow or disappointment,Friends and relatives gathered to commiserate the passing away of the great leader.,FALSE
 412,"regurgitate, V",L,bring up again to the mouth,Cows are able to regurgitate the fodder eaten several hours earlier.,FALSE
 414,"clairvoyant, N/Adj. ",Fr.,a person claiming to be able to see events in the future,The clairvoyant claimed she could predict the outcome of the election.,FALSE
 415,"acquisitive, Adj.",L,too interested to collect money or other possessions,The acquisitive businessman is looking for new ways to expand his fortune. ,FALSE
@@ -164,7 +164,7 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 909,"fatuous, Adj.",L,"silly, foolish or pointless",To ask whether winters in Darjeeling  are cold or not is a fatuous question. ,
 913,"ephemeral, Adj.",Gk.,lasting for a very short time,Fashions are ephemeral: new ones regularly drive out the old.,
 924,"chaff, N",ME,seed coverings and other debris separated from the seed in threshing grain,"After the harvesting season is over, farmers become busy separating the chaff from the grain. ",
-932,"cliché, N",Fr.,phrase or expression that has been used so often that it is no longer interesting,His speech was filled with cliches such as 'love is blind' and 'opposites attract'.  ,
+932,"clichÃ©, N",Fr.,phrase or expression that has been used so often that it is no longer interesting,His speech was filled with cliches such as 'love is blind' and 'opposites attract'.  ,
 934,"scrumptious, Adj.",Unknown,very pleasant to taste; delicious,My mother has baked a scrumptious chocolate cake. ,
 938,"frankincense, N",ME,"substance that is burned for its sweet smell, used in ancient religious ceremonies",Frankincense was one of the gifts brought by the Wise Men of the East when Jesus Christ was born.,
 950,"anomalous, Adj.",L,"inconsistent with or deviating from what is usual, normal or expected",Researchers could not explain the anomalous test results. ,
@@ -200,11 +200,11 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 1271,"axiom, N",Gk.,"a statement which is regarded as being established, accepted, or true",Nothing is permanent but change' is an example of an axiom.,
 1275,"conflagration, N",L,"a large, destructive fire, often one that spreads quickly","The wildfire became a massive conflagration, destroying hundreds of homes.",
 1290,"braid, N",Germanic,"length of hair, rope, or fabric made by weaving three or more strands together",She wove her hair into a braid before tying the end with a ribbon.,
-1302,"feisty, Adj.",ME,"lively, energetic, spirited, and sometimes aggressive or determined","Despite her small size, she’s a feisty player on the basketball court.",
+1302,"feisty, Adj.",ME,"lively, energetic, spirited, and sometimes aggressive or determined","Despite her small size, sheâ€™s a feisty player on the basketball court.",
 1312,"austere, Adj.",Gk.,severe or strict in manner or attitude; having no comforts or luxuries,The headmaster is such an austere man that every student is afraid of him. ,
 1342,"spasm, N",Gk.,a sudden involuntary musclular contraction; a sudden brief spell of activity or sensation,A spasm of coughing woke him up. ,
 1345,"crevasse, N",Old Fr.,"a deep open crack in a very thick layer of ice, usually in a glacier","While climbing mountains, one must beware of falling into a crevasse. ",
-1346,"feint, N",Fr.,"a deceptive or pretended movement, especially in sports or fighting",The boxer’s quick feint with his left hand distracted his rival before the knockout punch.,
+1346,"feint, N",Fr.,"a deceptive or pretended movement, especially in sports or fighting",The boxerâ€™s quick feint with his left hand distracted his rival before the knockout punch.,
 1347,"desultory, Adj.",L,"lacking plan, purpose or enthusiasm; half-hearted","Since both the teams had been eliminated, the game was played in a desultory fashion. ",
 1354,"apocalypse, N",Gk.,the complete final destruction of the world as described in the Bible; an event of great destruction,The apocalypse of World War II cannot easily be erased from memory.,
 1369,"sashay, V",English,"to walk or move in an elegant, confident, and often showy manner",The models sashayed down the ramp displaying the costumes that they were wearing. ,

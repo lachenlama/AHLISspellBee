@@ -1,4 +1,4 @@
-SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
+ï»¿SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 22,"tinge, V",L,colour slightly,The car looks completely different after a tinge of silver on the hood.,FALSE
 52,"ladle, N",OE,a large long-handled spoon with a cup-shaped bowl used for serving a liquid,The chef poured out the soup with a ladle. ,
 75,"yacht, N",Dutch,a medium-sized sailing boat,The INS Trishna was the first Indian yacht to circumnavigate the earth.,
@@ -51,7 +51,7 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 437,"magnificence, N",L,very good,The Taj Mahal is unparalleled in beauty and magnificence.,
 438,"inflammation, N",Fr.,a condition in which an area of the skin becomes hot and often painful,The batsman had to retire hurt as the inflammation in his knee was unbearable.,
 443,"hysteria, N",Gk.,emotional instability; state of extreme emotion,"Every five years, India is gripped by election hysteria.",
-484,"conscience, N",L,"a person’s moral sense of right and wrong, which guides their thoughts and actions",He felt guilty because his conscience told him he had done the wrong thing.,FALSE
+484,"conscience, N",L,"a personâ€™s moral sense of right and wrong, which guides their thoughts and actions",He felt guilty because his conscience told him he had done the wrong thing.,FALSE
 486,"doodle, V/N",German,scribble absent-mindedly; a rough drawing made absent-mindedly,"During the meeting, he doodled on his notepad creating random patterns. ",FALSE
 507,"prolific, Adj.",L,producing in abundance,Cristiano Ronaldo is a prolific goal-scorer.,
 508,"versatile, Adj.",L,able to adapt or be adapted to many different functions or activities,Shah Rukh Khan is a versatile actor since he has acted out a variety of roles.,
@@ -240,7 +240,7 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 1317,"eccentric, Adj./N",Gk.,unconventional and slightly strange behaviour,Witches and wizards are generally portrayed as eccentric characters in movies. ,
 1318,"exemplary, Adj.",L,serving as a desirable model; very good; serving as a warning or deterrent,She was rewarded with a Certificate of Merit for her exemplary performace in academics. ,
 1329,"serene, Adj.",L,"calm, peaceful and untroubled",We camped in the serene surroundings of the distant mountain lake. ,
-1343,"forceps, N",L,a pair of pincers or tweezers used in surgery or in a laboratory,The surgeon carefully used forceps to extract the bullet from the man's thigh. ,
+1343,"forceps, N",L,a pair ofÂ pincersÂ orÂ tweezersÂ used in surgery or in a laboratory,The surgeon carefully used forceps to extract the bullet from the man's thigh. ,
 1355,"archipelago, N",Gk.,a group or chain of islands closely scattered in a body of water. ,The Maldives in the Indian Ocean is an archipelago. ,
 1367,"calligraphy, N",Gk.,decorative handwriting with a pen or brush,Andrew is in great demand for writing certificates because of his calligraphy. ,
 1371,"brittle, Adj.",OE,hard but liable to break easily,"As we grow older, our bones become brittle and liable to break at the slightest accident. ",
@@ -307,7 +307,7 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 1602,"exhaustible, Adj. ",L,capable of being used up or finished,The fossil fuel supply is exhaustible and it will run out eventually. ,
 1605,"incinerator, N",L,an apparatus for burning waste material at high temperature,The city's waste management facility installed a new incinerator to efficiently dispose of non-recyclable waste.,
 1606,"inception, N",L,the establishment or starting point of an institution or activity,She has been a board member since the inception of the company. ,
-1607,"implicit, Adj. ",L,suggested though not directly expressed; always to be found in,"Her approval was implicit in her smile, even though she didn’t say a word.",
+1607,"implicit, Adj. ",L,suggested though not directly expressed; always to be found in,"Her approval was implicit in her smile, even though she didnâ€™t say a word.",
 1608,"hazardous, Adj. ",Fr.,risky; dangerous,"Working in a chemical plant can be hazardous, so strict safety protocols are enforced to protect the employees.",
 1611,"grimace, N/V",Spanish,twisted expression of the face expressing disgust or pain,She grimaced in pain when the stone fell on her toe. ,
 1613,"glossary, N",L,"an alphabetical list of words relating to a specific subject, with explanations",The textbook included a comprehensive glossary at the end to help students understand the subject matter.,
@@ -326,7 +326,7 @@ SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
 1646,"deterrent, N",L,a thing that discourages or is intended to discourage someone from doing something,CCTV Cameras are a major deterrent to crimes. ,
 1647,"shrine, N",Germanic,"a place regarded as holy, marked by a building or other construction",Pilgrims travelled from all over the world to visit the ancient shrine and pay their respects.,
 1651,"conversant, Adj.",Old Fr.,familiar with or knowledgeable about something,"She is conversant with the latest advancements in technology, which makes her an invaluable asset to the team.",
-1652,"convulsion, N",L,"a sudden, violent, irregular movement of the body caused by involuntary contraction of muscles",The sudden convulsion of the patient’s body indicated a serious medical condition that required immediate attention.,
+1652,"convulsion, N",L,"a sudden, violent, irregular movement of the body caused by involuntary contraction of muscles",The sudden convulsion of the patientâ€™s body indicated a serious medical condition that required immediate attention.,
 1653,"corpulent, Adj. ",L,fat,The corpulent man did not fit in the chair. ,
 1654,"countenance, N/V",Old Fr.,a person's face or facial expression; admit as acceptable or possible,He maintained a calm countenance despite the immense mental pressure that he was under. ,
 1659,"credential, N",L,"a qualification, achievement, or quality of a person's background, esp. for their suitability for something ",Her impressive credentials made her the ideal candidate for the position. ,
