@@ -1,316 +1,520 @@
-ÔªøSERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
-1,"ruckus, N",Unknown,a noisy and unpleasant disturbance,The ruckus caused by my neighbours disturbed my child's sleep.,FALSE
-2,"deluge, N",Old Fr.,a severe flood,The only survivors of the Biblical deluge were Noah and the occupants of his Ark. ,FALSE
-3,"tinge, V",L,colour slightly,The car looks completely different after a tinge of silver on the hood.,FALSE
-4,"queasy, Adj.",Old Fr.,feeling sick,Travellers by sea are bound to feel queasy due to the turbulence of the sea.,FALSE
-5,"shrewd, Adj.",OE,showing good judgement,"Among the courtiers of Akbar's court, none was as shrewd as Birbal.",FALSE
-6,"easel, N",Dutch,a wooden frame on legs to hold an artist's work in progress,Picasso used a mahogany easel while painting the 'Blue Period'.,FALSE
-7,"knack, N",Unknown,a skill at performing a task,Raju is the family handyman since he has a knack for repairing things around the house.,FALSE
-8,"adroit, Adj.",Fr.,clever in using the hands or mind,Houdini was the most adroit escape artist ever.,FALSE
-9,"cynic, N",Gk.,a person who has  a low opinion of human nature,He is such a cynic that he thinks that people who work for a charity must be stealing half the money they collect.,FALSE
-10,"na√Øve, Adj.",Fr.,"showing a lack of wisdom, experience or judgement; innocent or simple","If you believe that all politicians work for the welfare of society, then you are a bit too na√Øve.",FALSE
-11,"malign, V",L,say unpleasant things about,Our competitors are trying to malign the good name of our company by spreading rumours.,FALSE
-12,"harass, V",Fr.,trouble someone by constant interference or bullying,The new boy was harassed so much by the seniors that he withdrew from school.,TRUE
-13,"despot, N",Gk.,a ruler with total power,"'The Last King of Scotland' is a film on Idi Amin, the despot of Uganda.",FALSE
-14,"rebut, V",Old Fr.,prove to be false,"In a debate competition, the contestants try to rebut each other's arguments.",FALSE
-15,"broach, V",Old Fr.,raise a subject for discussion,She dreaded having to broach the subject of money with her father.,FALSE
-16,"acrid, Adj.",L,unpleasantly bitter,Our Chemistry teacher has taken ill due to the acrid fumes of the laboratory.,FALSE
-17,"exultant, Adj.",L,very happy and excited,The supporters let out an exultant cry when their team won the match. ,FALSE
-18,"hype, N",Unknown,excessive publicity,The Nano was launched with much hype and fanfare.,FALSE
-19,"cygnet, N",Old Fr.,a young swan,Rajani's pet swan has hatched a pair of cygnets of the same colour.,FALSE
-20,"docile, Adj.",L,willing to accept control or instruction; submissive,The lamb is a docile animal.,FALSE
-21,"myriad, N",Gk.,a countless or very great number,The myriad political parties in India can baffle the average foreigner.,FALSE
-22,"elicit, V",L,draw out,The new teacher tried his best to elicit a response from his class.,FALSE
-23,"cinnamon, N",ME,"the inner bark of a SE Asian tree used in cooking as a spice, esp to give flavour to sweet foods",The taste of the sweet dish was enhanced by adding some cinnamon sticks.,FALSE
-24,"clout, N",OE,a heavy blow,A clout on the head with the rifle butt was enough to kill the bear.,FALSE
-25,"aerate, V",L,introduce air into,The four miners lost their lives in spite of the best efforts to aerate the tunnel.,FALSE
-26,"affront, N",Old Fr.,remark that causes offence,The clergy could not accept the affront made by the junior priest.,FALSE
-27,"erudite, Adj.",L,having knowledge,Dr. Radhakrishnan was erudite in both Indian philosophy and ethics.,FALSE
-28,"epitaph, N",Gk.,words written in memory of the person who has died,"His epitaph on the tombstone read, 'World's best father.'",FALSE
-29,"scruple, N",L,a feeling of doubt as to whether an action is morally right,He had no scruples about spying on his wife.,FALSE
-30,"rampage, N",Unknown,violent behaviour; rush around in a wild and violent way,"The rumour of a bomb at the public meeting caused a rampage, killing several people.",FALSE
-31,"unkempt, Adj.",OE,having an untidy appearance,Pravakar was sent home as he came to school with unkempt hair.,FALSE
-32,"debacle, N",Fr.,complete failure,An immediate result of the debacle was that the head coach was sacked.,FALSE
-33,"pivotal, Adj.",Fr.,turning on a pivot; central in importance,The Prime Minister played a pivotal role in getting the treaty signed.,FALSE
-34,"scalpel, N",L,a knife with a small sharp blade,The frog was dissected with a scalpel in the laboratory.,FALSE
-35,"insipid, Adj.",L,lacking flavour,I studied through the night drinking mugs of insipid coffee.,FALSE
-36,"arduous, Adj.",L,difficult and tiring,It was an arduous task for the little girl to carry pail after pail of water.,FALSE
-37,"cryptic, Adj.",Gk.,mysterious or obscure in meaning,He gave us a cryptic message to pass on.,FALSE
-38,"lectern, N",L,a tall stand with a sloping top from which a speaker can read while standing,"In a church service, the Bible is always placed on a lectern.",FALSE
-39,"liquefy, V",L,make or become liquid,Molten lava is actually liquefied rock.,FALSE
-40,"dilemma, N",Gk.,a situation in which a difficult choice has to be made between equally undesirable alternatives,The choice between the Devil and the deep sea is a perfect example of a dilemma.,FALSE
-41,"cursory, Adj.",L,hasty and therefore not thorough,The overnight report was written in a cursory manner.,FALSE
-42,"palette, N",Fr.,a thin board on which an artist mixes paint,MF Hussain's favourite palette was the one given him by Picasso.,FALSE
-43,"opulent, Adj.",L,showily rich and luxurious,The Shah of Iran lived an opulent life even while in exile.,FALSE
-44,"quintet, N",Italian,a group of five people playing music,Mr. Harrow plays the clarinet in the club quintet.,FALSE
-45,"pliable, Adj.",Fr.,easily bent,The latest camera tripod is made of light-weight pliable material.,FALSE
-46,"chassis, N",Fr.,the base frame of a vehicle,The jeep's chassis was broken into two when it fell off the cliff.,FALSE
-47,"abysmal, Adj.",L,"extremely bad, horrible; very deep",India's batting performance was so abysmal that they lost by a huge margin of runs.,FALSE
-48,"lozenge, N",Old Fr.,a tablet of medicine that is sucked to soothe a sore throat,"After having made the speech, he popped a lozenge.",FALSE
-49,"embezzle, V",Old Fr.,steal money under one's control,India is still very backward because a large number of people continue to embezzle large sums of public money.,FALSE
-50,"crucifix, N",L,a model of the cross with a figure of Christ upon it,The woman had a crucifix hanging from her necklace.,FALSE
-51,"forensic, Adj.",L,having to do with the use of scientific methods in the investigation of crime,The police cordoned the area off until the arrival of the forensic experts.,FALSE
-52,"quandary, N",L,a state of uncertainty,I am in a quandary as to whether I should travel during the strike or not.,FALSE
-53,"caffeine, N",Fr.,substance found in tea and coffee which stimulates the central nervous system,Tea is a known stimulant since it contains caffeine.,FALSE
-54,"vestment, N",L,a robe worn by the clergy or members of the choir during service,The bishop presented the new priests with a vestment for their ordination.,FALSE
-55,"synopsis, N",Gk.,a brief summary,Richard has recently submitted a synopsis of his research theory.,FALSE
-56,"poignant, Adj.",Old Fr.,arousing a painful sense of sharpness,'Great Expectations' is a poignant story of Pip.,FALSE
-57,"berserk, Adj.",Old Norse,out of control with anger or excitement,The crowd went berserk smashing windows and overturning parked vehicles.,FALSE
-58,"accolade, N",Fr.,something given as a special honour,Sachin Tendulkar has won several accolades for his cricketing landmarks.,FALSE
-59,"penitent, Adj.",L,sorrow and regret for having done wrong,Lenny was penitent for having hurt his wife's feelings.,FALSE
-60,"abattoir, N",Fr.,a slaughter-house,It is a sad sight to see old and weary buffaloes marched to the abattoir.,FALSE
-61,"paraffin, N",German,a flammable substance obtained from petroleum uses as fuel,We are lighting paraffin lamps in these days of power cuts.,FALSE
-62,"charisma, N",Gk.,the powerful personal quality that some people have to attract and impress other people,The candidate for the President of America must have great personal charisma.,FALSE
-63,"machismo, N",Mex-Sp.,strong or aggressive male pride,The WWE is a platform for the wrestlers to display their machismo.,FALSE
-64,"bequeath, V",OE,leave to someone by a will,The rich grandmother bequeathed all her wealth to her only grandson.,FALSE
-65,"chauffeur, N",Fr.,a person employed to drive a car; be a driver for,Large hotels employ chauffeurs to drive their guests.,FALSE
-66,"synagogue, N",Gk.,a building where a Jewish assembly meets for religious worship,The Rabbi was last seen leaving the synagogue.,FALSE
-67,"cacophony, N",Gk.,a harsh mixture of sound,Much of what passes off as music is really cacophony.,FALSE
-68,"manoeuvre, N",Fr.,a movement or series of moves,The sport of gymnastics involves several skilful manoeuvres.,FALSE
-69,"limousine, N",Fr.,a large luxurious car,The newly wed couple arrived in a limousine.,FALSE
-70,"boulevard, N",Fr.,"a wide street, typically one lined with trees",The newly wed couple walked down the churchyard boulevard towards the waiting car.,FALSE
-71,"soliloquy, N",L,a speech in a play when a character speaks his thoughts aloud,'To be or not to be' is one of the most famous of Shakespearean soliloquies.,FALSE
-72,"supersede, V",L,take the place of,Cellular phones have superseded landline phones as the preferred mode of communication.,FALSE
-73,"ambiguous, Adj.",L,not clear or decided; (of Language) having more than one meaning,"The Chairman made an ambiguous statement, leaving the board members guessing.",FALSE
-74,"pertinent, Adj.",L,relevant or appropriate,The participants' request for the meanings of words is perfectly pertinent.,FALSE
-75,"blaspheme, V",Gk.,speak irreverently about God or sacred things,"Salman Rushdie is supposed to have blasphemed the name of God in his novel, 'The Satanic Verses'.",FALSE
-76,"ingenious, Adj.",L,"clever, original and inventive","When it was invented by Edison, the bulb was an ingenious device.",FALSE
-77,"personnel, N",Fr.,"employees, staff",Our customer care personel shall be able to answer all your queries.,FALSE
-78,"champagne, N",Fr.,"a white sparkling wine from northeastern France, often drunk at special occasions","After India's win at the World Cup, the champagne flowed abundantly.",FALSE
-79,"cubicle, N",ME,a small room that is made by separating off part of a larger room,The cubicles in cyber-cafes provide enough privacy to the customers.,FALSE
-80,"rheumatism, N",Gk.,any disease marked by an inflammation and pain in the joints and  muscles,Rheumatism in the joints of her legs reduced her mobility to a great degree.,FALSE
-81,"diminutive, Adj.",L,extremely small; (of a word) used to convey smallness,The dog's diminutive dimensions surprised everyone.,FALSE
-82,"rejuvenate, V",L,make to look younger,I go to Sandakphu every year to rejuvenate my soul.,FALSE
-83,"allegiance, N",Old Fr.,loyalty to a person of a higher status,Millions of Roman Catholics throughout the world owe allegiance to the Pope in Vatican City. ,FALSE
-84,"millennium, N",L,a period of a thousand years,"If we do not care enough, many more species of birds and animals shall become extinct in the present millennium.",TRUE
-85,"lacklustre, Adj.",Unknown,lacking in energy or inspiration,The Indian hockey team put up a lacklustre performance.,FALSE
-86,"malevolent, Adj.",L,wishing evil to others,Witches are generally portrayed in movies and cartoons as malevolent women.,FALSE
-87,"exhilarate, V",L,cause to feel very happy or lively,The exhilarating news brought smiles on everyone's faces.,FALSE
-88,"silhouette, N",Fr.,the dark shaped outline of someone or something seen against a lighter background,"In many of his movies, Batman makes his appearance on screen as a silhouette.",FALSE
-89,"eucalyptus, N",L,"an evergreen Australian tree valued for its wood, gum, oil and resin",The path was lined with eucalyptus trees.,FALSE
-90,"meningitis, N",Gk.,disease in which the meninges become inflamed owing to infection,Meningitis is a common disease seen in the tropics.,FALSE
-91,"susceptible, Adj.",L,likely to be influenced or harmed by a particular thing,Leos are said to be susceptible to flattery.,FALSE
-92,"commemorate, V",L,honour the memory of,A postage stamp was released to commemorate the first ascent of Kanchenjunga.,FALSE
-93,"haemorrhage , N",Gk.,escape of blood from a burst blood vesssel,The gentleman suffered a brain haemorrhage when he fell.,FALSE
-94,"counterfeit, Adj.",Old Fr.,made as exact imitation of something valuable so as to deceive,About two lakh rupees of counterfeit notes was seized by the police.,FALSE
-95,"corroborate, V",L,give support to,The witness corroborated the boy's account of the murder.,FALSE
-96,"dilapidated, Adj.",L,in a state of disrepair or ruin,"Due to lack of funds, the historical fort lies in a dilapidated condition.",FALSE
-97,"incorrigible, Adj.",L,having bad habits that cannot be changed,Rakesh is an incorrigible liar.,FALSE
-98,"contemptuous, Adj.",L,showing contempt,Nobody likes contemptuous people.,FALSE
-99,"annihilation, N",L,complete destruction or defeat,"With the fall of the last wicket, India's annihilation was complete.",FALSE
-100,"surveillance, N",Fr.,close observation of a suspected spy or criminal,The surveillance camera caught John stealing jewellery from the store.,FALSE
-101,"unassailable, Adj.",L,"unable to be attacked, questioned or defeated",Tiger Woods took an unassailable lead in the tournament.,FALSE
-102,"repercussion, N",L,"the consequences of an event or action, usually bad or unpleasant",The collapse of the company will have repercussions for the entire industry.,FALSE
-103,"quintessential, Adj.",L,perfect; most important,Rambo is the quintessential tough guy.,FALSE
-104,"commensurate, Adj.",L,equal in size or proportion,The salary paid will be commensurate with experience.,FALSE
-105,"inconsequential, Adj",Unknpwn,not important,Do not waste time on inconsequential details.,FALSE
-106,"voracious, Adj.",L,wanting or devouring great quantities of food,The legendary Bhim had a voracious appetite for 'laddoos'.,FALSE
-107,"frivolous, Adj.",L,"not having any serious basis, purpose or value",The frivolous nature of the youth today is a matter of concern.,FALSE
-108,"amorous, Adj.",L,"showing, feeling or relating to love",She rejected his amorous advances.,FALSE
-109,"belligerent, Adj.",L,hostile and aggressive,The hooligans were in a belligerent mood after their team lost the match.,FALSE
-110,"amenable, Adj.",Old Fr.,open and responsive to suggestion; easily persuaded or controlled,It is easy to work under Mr. Smith's supervision because he is an amenable person.,FALSE
-111,"dishevelled, Adj.",Old Fr.,untidy; disordered,"After the fight, both the boys appeared dishevelled.",FALSE
-112,"euphoric, Adj.",Gk.,excitement and happiness,The entire school is euphoric as they were crowned champions at the Inter-School athletics meet.,FALSE
-113,"diffident, Adj.",L,modest or shy because of a lack of self-confidence,Who would have thought that the diffident boy would grow up to be one of the most well-known actors?,FALSE
-114,"decorous, Adj.",L,in keeping with good taste and propriety; polite and restrained,One is expected to be decorous in public places.,FALSE
-115,"diligent, Adj.",L,having or showing care in one's work or duty,Simon has become so diligent in his studies that he has improved by leaps and bounds.,FALSE
-116,"rigorous, Adj.",L,harsh or severe; very thorough or accurate,Sukra followed a rigorous routine everyday for several years to be crowned the body-building champion.,FALSE
-117,"debris, N",Fr.,scattered items or pieces of rubbish,"After the school fete was over, we helped clean up the debris.",FALSE
-118,"cuisine, N",Fr.,a style of cooking; food served in a restaurant,The Park in Darjeeling is famous for serving authentic Thai cuisine.,FALSE
-119,"stalwart, Adj.",Scots,"loyal, reliable and hard-working",Satish is a stalwart supporter of the Congress Party.,FALSE
-120,"paunch, N",Old Fr.,a stomach that is large or sticks out,Mr. Banerjee's paunch makes it difficult for him to move about.,FALSE
-121,"sabotage, V","Fr,",deliberately destroy or damage,My mother sabotaged my plan to go for a ride with friends by puncturing the tyres of my bike.,FALSE
-122,"kaleidoscope, N",Gk.,a tube containing mirrors and pieces of coloured glass; a constantly changing pattern,A kaleidoscope works on the principle of reflection of light.,FALSE
-123,"treacherous, Adj.",Old Fr.,unable to be trusted; having hidden or unpredictable dangers,"In the field of business and politics, treacherous acts are commonplace.",FALSE
-124,"claustrophobic, Adj.",L,suffering from an extreme fear of being in an enclosed space,"The narrow and crowded streets, the congested marketplace and the unplanned buildings gave the town a claustrophobic atmosphere.",FALSE
-125,"therapeutic, Adj.",Gk.,relating to the healing of diseases; having a good effect on the body or mind,Listening to certain kinds of music is believed to have a therapeutic effect on the body.,FALSE
-126,"tariff, N",Italian,a tax to be paid; a table of fixed charges,We cannot stay at that hotel because the tariff is beyond our budget.,FALSE
-127,"stupefy, V",L,make stupid or insensible,The wild cat was stupefied by the blinding headlights of the car.,FALSE
-128,"spectre, N",Fr.,a ghost; a possible unpleasant or dangerous occurrece,Banquo's spectre disrupted Macbeth's party.,FALSE
-129,"predecessor, N",L,a person who held a job or office before the current holder,The present Headmaster has to rectify the mistakes that his predecessor had committed.,FALSE
-130,"holocaust, N",Gk.,destruction or slaughter on a mass scale esp. of the Jews under the Nazi regime,'Schindler's List' is a touching movie on the survivors of the holocaust.,FALSE
-131,"liaison, N",Fr.,communication or cooperation between people or organisations,The liaison officer in Kolkata shall be able to process your request for an extension on your visa.,FALSE
-132,"tranquillize, V",L,give a calming or sedative drug to,Wild animals are tranquillized before they are treated for illness or removed from their habitat.,FALSE
-133,"cartridge, N",Fr.,"a container holding film, ink or other item; a casing for a charge and a bullet or shot for a gun",The empty cartridge shells were collected to be filled and reused.,FALSE
-134,"carrion, N",Old Fr.,the decaying flesh of dead animals,Vultures and crows feed on carrion.,FALSE
-135,"conciliate, V",L,make calm or content; mediate in a dispute,The hotel manager conciliated the angry guest by offering him an extra bottle of wine.,FALSE
-136,"odyssey, N",Homer,long eventful journey,"The novel, 'Huckleberry Finn' is a record of the young hero's odyssey down the Mississippi river.",FALSE
-137,"idyllic, Adj.",Gk.,"very happy, peaceful or beautiful",Many Bollywood songs have been shot in idyllic locations in Switzerland.,FALSE
-138,"indigenous, Adj.",L,originating or occurring naturally in a place; native,The Lepchas are regarded as the indigenous people of the Darjeeling hills and Sikkim.,FALSE
-139,"lustre, N",Fr.,a soft glow or shine; prestige or honour,Shampoo advertisements claim that using their products will give lustre to our hair.,FALSE
-140,"bizarre, Adj.",Italian,very strange or unusual,He was injured in a bizarre accident when a footbridge that he was walking on collapsed.,FALSE
-141,"gruesome, Adj.",Scot.,very unpleasant and horrifying,Gruesome photographs of the bodies at the accident site were uploaded in the internet.,TRUE
-142,"erroneous, Adj.",L,incorrect,The umpire's erroneous judgement of the offside goal cost us the match.,FALSE
-143,"endeavour, N",Unknown,a serious effort to achieve something; hard work,His excellent performance in the ICSE examination is the result of his endeavour.,FALSE
-144,"misdemeanour, N",Old Fr.,a minor wrongdoing,Rajeev was made to stand outside class because his failure to complete his homework was considered a misdemeanour.,FALSE
-145,"migraine, N",Fr.,a severe headache often accompanied by nausea and disturbed vision,I could not attend school yesterday due to migraine.,FALSE
-146,"masquerade, N",Fr.,a pretence; a ball at which those attending wear masks,His masquerade at the party as a rich businessman did not last for long since he was recognised as the neighbourhood loafer.,FALSE
-147,"maestro, N",Italian,a notable male conductor or classical musician; a notable man in any field of activity,Pandit Ravi Shankar is a world-renowned sitar maestro.,FALSE
-148,"malodorous, Adj.",L,smelling very unpleasant,The malodorous latrines of the school caused great embarrassment when the visitors came.,FALSE
-149,"nuisance, N",Old Fr.,a person or thing causing annoyance or difficulty,"Since the upright bureaucrat was proving a nuisance, he was transferred to a remote district by the political establishment.",FALSE
-150,"pistachio, N",Gk.,"a small nut with an edible pale green kernel, the seed of an Asian tree",Some of the gift packs that are exchanged at Indian marriage engagements invariably contain pistachios because they are considered a delicacy.,FALSE
-151,"piteous, Adj.",Old Fr.,deserving or arousing pity,"In the cold night outside, the puppy's piteous cry went unheard by its owner.",FALSE
-152,"juggernaut, N",Sanskrit,a large heavy vehicle,The Shaktiman trucks owned by the army are juggernauts.,FALSE
-153,"cymbal, N",Unknown,a musical instrument consisting of a round brass plate which is struck against,We could hear the clash of cymbals before we saw the festive pageant.,FALSE
-154,"impervious, Adj.",L,not allowing fluid to pass through; unable to be affected by,The dictator was impervious to the suffering of his subjects.,FALSE
-155,"fiend, N",OE,an evil spirit; a very wicked or cruel person,"In the 'Chota Bheem' series, little Bhim fights against and slays fiends.",FALSE
-156,"revulsion, N",L,a feeling of disgust or horror,She was struck with revulsion at the sight of the dead animal. ,FALSE
-157,"chivalrous, Adj.",Old Fr.,polite and gallant esp. towards women,"In today's cut-throat world where 'survival of the fittest' is the rule of the day, chivalrous acts are far and few between.",FALSE
-158,"genocide, N",Gk.,the deliberate killing of a very large number of people from a particular ethnic group or nation,The most infamous genocide till date is that of the Jews under Hitler's Nazi regime.,FALSE
-159,"ascension, N",L,the action of ascending in status; the ascent of Christ into heaven after the Resurrection,His ascension from an ordinary village boy to the Prime Minister of the nation is like a fairy tale.,FALSE
-160,"deferential, Adj.",L,respectful,Devendra was so deferential to his political bosses that they rewarded him by awarding him a huge contract.,FALSE
-161,"defecate, V",L,discharge waste matter from the bowels,"In much of rural India, people still defecate in the open fields.",FALSE
-162,"ominous, Adj.",L,suggesting that something bad is going to happen,I think it's rather ominous that they haven't replied to your letter.,FALSE
-163,"trauma, N",Gk.,a deeply distressing experience; emotional shock following a stressful event,I am still to recover from the trauma of travelling in an aeroplane hijacked by terrorists.,FALSE
-164,"pillage, V",ME,rob or steal with violence in wartime,The Muslim and Mongol invaders pillaged India several times.,FALSE
-165,"mutineer, N",L,"a person, esp. a soldier or sailor, who rebels against authority","After the mutineers were overpowered and captured, they were court martialled.",FALSE
-166,"incarcerate, V",L,to imprison or to confine in a place,Thousands of freedom fighters were incarcerated by the British without a proper trial.,FALSE
-167,"ascetic, N",Gk.,a strictly self-disciplined person who avoids any pleasures or luxuries,There are many ascetics in India.,FALSE
-168,"persuasive, Adj.",L,good at making someone do or believe something; providing sound reasoning or argument,Siddharth was so persuasive that I went along with his foolish plan.,FALSE
-169,"heron, N",Old Fr.,fresh water wading bird,Herons are a common sight in the paddy fields of Northern India.,FALSE
-170,"forfeit, V",Old Fr.,give somethin up; take away something as a penalty; be deprived of something,The Pakistani fast bowler had to forfeit two matches due to his misconduct with the umpire.,FALSE
-171,"graffiti, N",Italian,"inscriptions of drawing scribbled, scratched or spread on a surface",Political graffiti has been banned by the Election Commission of India.,FALSE
-172,"cappuccino, N",Italian,coffee with milk made frothy with pressurized steam,Cappuccino coffee is a popular drink in Milan.,FALSE
-173,"tortuous, Adj.",L,full of twists and turns,The Ganges follows a long tortuous path among the mountains before becoming a calm and still river.,FALSE
-174,"loathe, V",OE,regard with disgust,Students who are caught cheating in examinations are loathed by the teachers.,FALSE
-175,"perseverance, N",L,the quality that allows someone to continue trying,Edison is famous among scientists for his hardwork and perseverance.,FALSE
-176,"turnstile, N",Unknown,a mechanical gate with revolving arms that allows only one person at a time to pass through,Suresh stood at the turnstile and begged the narrator not to board the train.,FALSE
-177,"pandemonium, N",Milton,uproar or confusion,The announcement of the cancellation of all flights due to inclement weather caused pandemonium at the airport.,FALSE
-178,"girdle, N",OE,a belt or cord worn around the waist,The passer-by removed a copper coin from his girdle and gave it to the old man.,FALSE
-179,"itinerary, N",ME,a plan of a journey including the route and the places of visit,I drew up a detailed itinerary for my friend's visit to the State of Sikkim.,TRUE
-180,"esoteric, Adj.",Gk.,likely to be understood or enjoyed by only a few people with special knowledge or interest,"Classical music, whether Indian or Western, is for people with esoteric taste; for the rest there is pop.",FALSE
-181,"oxymoron, N",Gk.,a phrase that combines two words that seem to be opposite of each other,"""A deafening silence"" is an example of an oxymoron.",FALSE
-182,"buoyant, Adj.",Fr.,"floating, able to float",Salt water (Dead Sea) is more buoyant than fresh water.,FALSE
-183,"eavesdrop, V",ME,listen secretly to what other people are saying,We caught him eavesdropping on our conversation.,FALSE
-184,"kernel, N",OE,the inner part of a nut or seed; the most important part of an idea or a subject,The kernel of a walnut is edible and tasty.,FALSE
-185,"abscond, V",L,to escape from a place which you are not allowed to leave without permission; to leave secretly,She absconded from every children's home that they placed her in.,FALSE
-186,"acrylic, Adj.",L,made of a substance produced by chemical processes from a type of acid,Acrylic colours are commonly used to paint houses.,FALSE
-187,"chandelier, N",Fr.,"a large, round frame with branches that hold lights or candles usually hung from the ceiling",The most attractive thing in the grand palace was the crystal chandelier.,FALSE
-188,"cologne, N",German,a type of light perfume,"As he entered, the smell of his cologne filled the room.",FALSE
-189,"delectable, Adj.",ME,"(of food or drink) extremely pleasant to taste, smell or look at","As I walked down Baker's Street, the delectable smell of freshly baked bread entered my nostrils and watered my mouth.",FALSE
-190,"culinary, Adj.",L,connected with cooking or food,"When guests visit the house during festivals, one's culinary skills are put to test.",FALSE
-191,"euthanasia, N",Gk.,the practice of killing without pain a person suffering from a disease which cannot be cured,They argued in favour of legalizing euthanasia to end the suffering of terminally ill patients.,FALSE
-192,"pestilence, N",ME,any infectious disease that spreads quickly and kills a lot of people,"After years of war and pestilence, few people remained in the city.",FALSE
-193,"anachronism, N",Gk.,"a person, a custom or an idea that seems old-fashioned and does not belong to the present",The monarchy is seen by many people as an anachronism in the modern world.,FALSE
-194,"boutique, N",Fr.,a small shop selling fashionable clothes or expensive gifts,Several boutiques in our town had to shut down since they could not compete with the large departmental stores that began to open for business.,FALSE
-195,"emissary, N",L,a person who is sent to deliver an official message or to perform a special task,The king's special emissary was sent to deliver the top secret message.,FALSE
-196,"estranged, Adj.",Old Fr.,no longer living with one's husband or wife; no longer friendly or in contact with somebody,She is attempting to contact her estranged husband to break the news.,FALSE
-197,"chaperon/e, N",ME,accompany or look after; an older woman who took care of a younger unmarried woman,I'm sure that most children have been sent for this contest with a chaperone.,FALSE
-198,"flippant, Adj.",Unknown,not showing a serious or respectful attitude,You can't afford to be flippant about such serious matters.,FALSE
-199,"gesticulate, V",L,to move hands and arms to attract attention or make somebody understand what you are saying,He shouted and gesticulated from the other side of the busy street.,FALSE
-200,"assent, N",ME,official agreement to or approval of somethinf,The director has given her assent to the proposals.,FALSE
-201,"chisel, N",ME,"a tool with a sharp flat edge at one end used for shaping wood, stone or metal",The carpenter used a chisel to carve design into the wooden frame.,FALSE
-202,"deuce, N",Old Fr.,When both players in tennis have scored 40 each and one must win two points consecutively to win,It took a long time to complete the game since the deuce could not be broken by both players.,FALSE
-203,"delinquent, Adj.",L,showing a tendency to commit crimes (esp. of young people and their behaviour),The delinquent teenagers robbed the bank.,FALSE
-204,"desecrate, V",L,to damage a holy place or thing or treat it without respect,Some anti-social elements have desecrated the ancient temple.,FALSE
-205,"discrete, Adj.",ME,independent of other things of the same type,The organisms can be divided into discrete categories.,FALSE
-206,"excruciating, Adj.",L,extremely painful,"When he was kicked in the back, Neymar fell down in excruciating pain.",FALSE
-207,"effervescent, Adj.",L,"excited, enthusiastic and full of energy; liquid having or producing small bubbles of gas","Generally, the anchors of TV shows are effervescent personalities.",FALSE
-208,"grandeur, N",Fr.,the quality of being great and impressive in appearance,The grandeur of the Kanchenjunga from Darjeeling is unsurpassed.,FALSE
-209,"annotate, V",L,"to add notes to a book or text, giving explanations or comments","If the plays of Shakespeare are not annotated, they are difficult to follow.",FALSE
-210,"circuitous, Adj.",L,route or journey that is long and not direct,Taxi drivers in cities take a circuitous route to the passenger's destination to charge more fare than usual.,FALSE
-211,"encephalitis, N",Gk.,"a condition in which the brain becomes swollen, caused by an infection or an allergic reaction","Recently, there have been several cases of encephalitis deaths.",FALSE
-212,"benign, Adj.",ME,"kind and gentle, not hurting anybody; tumours not dangerous or likely to cause death",You would never have guessed his intentions from the benign expression on his face.,FALSE
-213,"conspicuous, Adj.",L,easy to see or notice; likely to attract attention,Mary's red hair always made her conspicuous in school.,FALSE
-214,"gregarious, Adj.",L,liking to be with other people; sociable,She is very outgoing and gregarious.,FALSE
-215,"farcical, Adj.",Fr.,ridiculous and not worth taking seriously,The trials conducted by kangaroo courts are farcical.,FALSE
-216,"ghetto, N",Italian,congested and unhygienic area of a city where many people of the same race or background live,"During Hitler's reign of terror, several Jews died in the ghettos.",FALSE
-217,"ignominious, Adj.",Fr.,that makes or should make you feel ashamed; humiliating,Brazil's ignominious defeat in the World Cup semi-final to Germany will be talked about for many more years to come.,FALSE
-218,"analogous, Adj.",Gk.,alike or similar in some way to another thing or situation,Sleep has often been thought of as being in some way analogous to death.,FALSE
-219,"brooch, N",ME,a piece of jewellery with a pin that can be fastened to clothes,The diamond brooch that fixed her saree in place attracted a lot of attention during the party.,FALSE
-220,"chasm, N",L,a deep crack or opening in the ground; a very big difference between two groups or people,The earthquake opened up a huge chasm on the earth's surface.,FALSE
-221,"congeal, V",ME,"blood, fat, etc that becomes thick or solid",The congealed blood on the floor was sufficient evidence of murder.,FALSE
-222,"hearse, N",ME,a vehicle used for carrying a coffin,The hearse wound its way through the crowd that had gathered on both sides of the street to pay their respects to the departed leader.,FALSE
-223,"intuitive, Adj.",L,ideas obtained by using feelings rather than by considering the facts,The fisherman had an intuitive sense of where a large catch of fish could be found.,FALSE
-224,"asphalt, N",ME,a thick black sticky substance used esp for making the surface of roads,The construction of the road is held up due to the shortage of asphalt.,FALSE
-225,"brochure, N",Fr.,a small magazine or book containing pictures and info about something or advertising something,Many private colleges produce glossy brochures to advertise their courses of study.,FALSE
-226,"colossal, Adj.",Fr.,extremely large,There are some colossal statues of Hindu and Buddhist deities in Sikkim.,FALSE
-227,"corduroy, N",Unknown,strong soft cotton cloth with a pattern of raised parallel lines on it,I have recently purchased a corduroy jacket.,FALSE
-228,"eerie, Adj.",ME,"strange, mysterious and frightening",I had an eerie feeling that I was not alone in the room.,FALSE
-229,"freight, N",ME,"the system of transporting goods by ships, planes, trains or trucks.",Goods that are ordered online arrive by freight.,FALSE
-230,"incongruous, Adj,",L,strange and not suitable in a particular situation,Her strange attire made her an incongruous figure in the formal atmosphere of the party.,FALSE
-231,"courteous, Adj.",ME,polite esp in a way that shows respect,The hotel staff are friendly and courteous.,FALSE
-232,"confetti, N",Italian,small pieces of coloured paper thrown at weddings or at special events,It has become a custom to shower the winners of a sporting event with confetti soon after they are awarded the trophy.,FALSE
-233,"azalea, N",Gk.,a type of bush that has colourful flowers that bloom in spring,The beautiful azalea bushes at the flower exhibition attracted a lot of attention. ,FALSE
-234,"sanguine, Adj.",ME,confident and hopeful,He is sanguine about the Company's future. ,FALSE
-235,"incontrovertible, Adj.",,impossible to deny or disprove,The incontrovertible evidence at the crime scene led to the arrest of the criminal. ,FALSE
-236,"homogeneous, Adj.",L,made up of the same or similar kind or nature,"Since all the spellers are high school students, we can say that this is a homogeneous group. ",FALSE
-237,"evanescent, Adj.",L,"soon pass out of sight, memory or existence; quickly fading or disappearing",The evanescent rainbow was quickly captured by the photographer.,FALSE
-238,"deleterious, Adj.",Gk.,damaging or harmful,Divorce is assumed to have deleterious effect upon the affected children. ,FALSE
-239,"ephemeral, Adj.",Gk.,lasting for a very short time,Fashions are ephemeral: new ones regularly drive out the old.,FALSE
-240,"abrogate, V",L,to end or cancel something in a formal and official way,History books tell us that the practice of Sati was abrogated by Lord William Bentick. ,FALSE
-241,"acumen, N",L,the ability to think clearly and make good decisions,The business acumen of Dhirubhai Ambani led to the successful foundation of the Reliance Group of Industries. ,FALSE
-242,"stylus, N",L,a tool used long ago for writing; a small tool used to write or touch buttons on a computer,Most of the ancient scriptures were painstakingly written using a stylus. ,FALSE
-243,"usurp, V",ME,to take and keep power in a forceful or violent way without the right to do so,Macbeth is a good example of someone who usurped power from the rightful ruler and his heirs. ,FALSE
-244,"tempestuous, Adj.",ME,full of strong emotions such as anger or excitement; affected by a violent storm,The decade leading upto the indepence of India was a tempestuous one. ,FALSE
-245,"puppeteer, N",ME,a person who uses puppets in performances to entertain people.  ,Many talent shows on TV feature some skilful puppeteers. ,FALSE
-246,"clich√©, N",Fr.,phrase or expression that has been used so often that it is no longer interesting,"His speech was filled with cliches such as ""finding your way"" and ""keeping the faith"". ",FALSE
-247,"irrevocable, Adj.",ME,not capable of being changed; impossible to revoke,She has made an irrevocable decision. ,FALSE
-248,"flamboyant, Adj.",Fr.,having a very noticeable quality that attracts a lot of attention,Virat Kohli is a flamboyant batsman. ,FALSE
-249,"extraneous, Adj.",L,not forming a necessary part of something; unimportant,She sped up the process by eliminating all extraneous steps. ,FALSE
-250,"enunciate, V",L,"pronounce words or parts of words clearly; make a clear statement of ideas, beliefs, etc.",It is important for the pronouncer to enunciate the words clearly for the benefit of the spellers. ,FALSE
-251,"debonair, Adj.",ME,"fashionable, attractive, confident (of a man)",Filmstars are usually debonair men. ,FALSE
-252,"catastrophe, N",Gk.,a terrible disaster,The earthquake that hit Nepal was a major catastrophe. ,FALSE
-253,"circumspect, Adj.",ME,wary and unwilling to take risks,"They were circumspect, observing the dog from a safe distance. ",FALSE
-254,"intrepid, Adj.",Fr.,fearless,Bear Grylls is an intrepid adventurer. ,FALSE
-255,"inveterate, Adj.",L,habitual; having a habit or interest that is unlikely to change,The inveterate gambler has lost all his savings. ,FALSE
-256,"ambit, N",ME,"bounds, limit",Vocational education is not within the ambit of most school systems in India. ,FALSE
-257,"faucet, N",N. Am.,tap,A plumber was called to fix the leaking faucet. ,FALSE
-258,"carafe, N",Fr.,a glass container for water or wine,We drank a carafe of wine. ,FALSE
-259,"rostrum, N",L,a raised platform for public speaking,"He shook his fists, struck the rostrum, and thundered while delivering his emotionally charged speech. ",FALSE
-260,"effluent, N",L,flowing out; liquid waste or sewage discharged into a water body,The effluent from the factory was dumped into the river.,FALSE
-261,"effigy, N",Fr.,sculpture or model of a person,An effigy of the unpopular leader was burnt in the public square.,FALSE
-262,"porcelain, N",Fr.,"a hard, white substance made by baking clay; china",Porcelain cups and plates are largely replaced by melamine products. ,FALSE
-263,"mantelpiece, N",ME,the shelf above a fireplace and the decorative pieces on the sides of the fireplace,The award that Suyog won for winning the Spelling Contest is proudly displayed on the mantelpiece. ,FALSE
-264,"foreseeable, Adj.",Unknown,being such as may be reasonably anticipated; something that can be forecast,There is hope that the water crisis in Darjeeling will be solved in the foreseeable future. ,FALSE
-265,"spaghetti, N",Italian,"pasta in the shape of long, thin strands",I was so hungry that I gobbled up the spaghetti in no time. ,FALSE
-266,"chieftain, N",L,the leader of a people or clan; a powerful member of an organisation,"After consultation with the village elders, the Naga chieftain pronounced the prisoner guilty of the crime. ",FALSE
-267,"precinct, N",L,"an area with a designated boundary; In N. America, a district for policing",Chowrasta in Darjeeling is a precinct that is out of bounds for vehicles. ,FALSE
-268,"mortgage, N/V",L,a legal agreement by which a bank lends money against debtor's property,My new flat is mortgaged to the State Bank of India in Darjeeling. ,FALSE
-269,"ukulele, N",Hawaiian,a small four stringed guitar of Hawaiian origin,He is a proficient ukulele player. ,FALSE
-270,"kleptomania, N",Gk.,"a recurrent desire to steal, without regard for need or profit",The rich filmstar is visiting a psychiatrist to cure herself of kleptomania. ,FALSE
-271,"plectrum, N",Gk.,a thin flat piece of or other flexible material used to pluck the strings of a musical instrument,"Without a plectrum to play the guitar with, the school guitarist felt handicapped. ",FALSE
-272,"oblique, Adj./N",L,neither parallel not at right angles; slanting,I was instructed to draw an oblique line across the page. ,FALSE
-273,"pageant, N",ME,public entertainment consisting of a procession of people in colourful costumes; a series of interesting and varied events,Various pageants were organised across the city in honour of the hero's return home. ,FALSE
-274,"paraffin, N",German,"a flammable waxy solid or liquid obtained from petroleum and used for sealing, waterproofing, candle-making",The lamp was kept burning throughout the night with paraffin. ,FALSE
-275,"petite, Adj.",Fr.,attractively small and dainty woman,The petite young girl walked down the corridor of men with confidence. ,FALSE
-276,"mercurial, Adj.",L,subject to sudden or unpredictable changes of mood or mind; containing mercury,Prayag could not retain his place on the team due to his mercurial temperament. ,FALSE
-277,"gaudy, Adj.",L,extravagantly bright or showy and tasteless,"He wears cheap, gaudy clothes. ",FALSE
-278,"umpteenth, Adj.",Unknown,number used to emphasize that something has happened on many other occasions,She was so agitated that she checked her watch for the umpteenth time. ,FALSE
-279,"gnome, N",L,"an imaginary creature like a tiny man, who guards the earth's treasures underground",The gnomes successfully repelled the giant who had dug a tunnel to reach the hidden jewels underground. ,FALSE
-280,"dutiable, Adj.",Old Fr.,things on which customs or other taxes have to be paid,The Customs officials at the airport seized all the dutiable goods that I had brought from my tour of Europe. ,FALSE
-281,"groggy, Adj.",Unknown,"dazed, weak or unsteady, esp from illness, intoxication, sleep, or a blow",The sleeping pills have left her feeling groggy in the mornings. ,FALSE
-282,"sibilant, Adj./N",L,making or characterised by a hissing sound ,Sherpa is a word that has a sibilant beginning. ,FALSE
-283,"viscount, N",L,a British nobleman ranking above a baron and below an earl,The feast organised by the king for the nobles was disturbed by the viscount who had too much to drink. ,FALSE
-284,"ravenous, Adj",Old Fr.,extremely hungry,I had been out all day and I was ravenous. ,FALSE
-285,"ornate, Adj.",L,elaborately or highly decorated,The ornate carvings of the Taj Mahal continue to fascinate millions of viewers world-wide. ,FALSE
-286,"quorum, N",L,minimum number of members that must be present for the proceedings of a meeting to be valid,The meeting was adjourned due to a lack of quorum. ,FALSE
-287,"indulgence, N",L,the act of allowing oneself to enjoy the pleasure of; involvement in an activity,The indulgence of his grandparents has spoiled little John who is turning into a brat. ,FALSE
-288,"mystical, Adj.",Gk.,relating to religious or spiritual truths that are beyond the intellect,I could feel the presence of mystical powers when the God-man entered the room. ,FALSE
-289,"amulet, N",L,"an ornament or small piece of jewellery thought to give protection against evil, danger, or disease",I wear an amulet given me by a holy man who has assured that it will ward off the evil eye. ,FALSE
-290,"riotous, Adj.",Old Fr.,marked by or involving public disorder; characterized by wild and uncontrolled behaviour,The riotous crowd destroyed a lot of public property before the police could restrain them. ,FALSE
-291,"synchronous, Adj.",Gk.,existing or occurring at the same time,The synchronous movements of the ballet dancers were beautiful to watch. ,FALSE
-292,"fuselage, N",Fr.,the main body of an aircraft,"When the aeroplane crash-landed, the fuselage broke into two halves. ",FALSE
-293,"cadence, N",Italian,rise and fall in pitch of the voice; sequence of notes comprising the close of a musical phrase,The girl's recitation of the poem was musical due to her measured cadence. ,FALSE
-294,"musketeer, N",Fr.,a soldier armed with a musket; member of the household troops of the French king,The Three Musketeers' by Alexandre Dumas is a popular story book found in school libraries around the world. ,FALSE
-295,"plasticine, N",English,a soft modelling material used esp by children,Children in nursery schools are given plasticine to make shapes out of. ,FALSE
-296,"extricate, V",L,free someone or something from a difficulty,He tried to extricate himself from the responsibilities of running the Club. ,FALSE
-297,"aberration, N",L,"a departure from what is normal, usual or expected, esp an unwelcome one",Mohan's outburst at the meeting was a shocking aberration for he is usually so reserved. ,FALSE
-298,"impeccable, Adj.",L,without mistakes or faults,Her English writing skills are impeccable. ,FALSE
-299,"impromptu, Ad/Av",L,done without preparation or planning,An impromptu press conference was held to explain the Government's stand on the issue. ,FALSE
-300,"Renaissance, N",L,"revival of art, architecture, literature under the influence of classical models",Leonardo da Vinci was a child of the Renaissance. ,FALSE
-301,"climactic, Adj.",English,acting as a culmination to a series of events; forming an exciting climax,"In the film's climactic scene, the hero is fatally injured by the villain. ",FALSE
-302,"equitable, Adj.",Fr.,fair and impartial,"The education system in our country strives to provide an equitable education to all students, regardless of their background. ",FALSE
-303,"fraudulent, Adj.",L,"obtained, done by or involving deception esp criminal deception",The businessman's fraudulent dealings were discovered by the Income Tax officials.,FALSE
-304,"ally, N/V",L,"a person, organisation or state that cooperates with another for an activity",He was forced to dismiss his closest political ally. ,FALSE
-305,"regime, N",L,"a government, esp an authoritarian one",He spent five years in prison for his opposition to the regime. ,FALSE
-306,"shrivel, V",Unknown,"to become dry and wrinkled from heat, cold, or old age",The plants in the garden shrivelled due to lack of water. ,FALSE
-307,"guer/rilla, N/Adj.",Spanish,a member of a small independent group fighting against the state,Half the country was controlled by guerrillas. ,FALSE
-308,"ablution, N",L,the washing of one's body or part of it as in a religious rite,"After performing his morning ablutions, the priest headed towards the temple. ",FALSE
-309,"accordion, N",German,musical instrument played by pressing buttons while stretching and squeezing it,Nobody could play the accordion like Aryan could. ,FALSE
-310,"encumbrance, N",Fr.,something that causes a burden or difficulty,"Without the encumbrance of a heavy backpack, I could sprint along the trail. ",FALSE
-311,"meagre, Adj.",L,small in quantity and poor in quality,They were forced to supplement their meagre income by selling vegetables in the evenings. ,FALSE
-312,"diaphragm, N",Gk.,layer of muscle that separates the lungs from the stomach area ,The yoga expert taught the students to breathe out from the diaphragm. ,FALSE
-313,"howdah, N",Urdu,a seat for riding on the back of an elephant,I kept slipping off the howdah as I rode through the jungle. ,FALSE
-314,"superfluous, Adj.",L,unnecessary; more than required or needed,He cleared all the superfluous things from his desk to make room for the new computer. ,FALSE
-315,"recluse, N",Old Fr.,a person who avoids other people and lives alone,"Tired of cities and crowds, he decided to go live by himself in the woods as a recluse. ",FALSE
+SERIALNO,WORD,ORIGIN,MEANING,SENTENCE,USED
+4,"tacit, Adj.",L,understood or meant without being stated,The tacit understanding between the home team and the umpire deprived the visitors of a win.,FALSE
+5,"coup, N",Fr.,a sudden violent seizure of power from a government,Gen. Musharaff came to power after a military coup.,FALSE
+7,"valise, N",Fr.,a small travelling bag or suitcase,Mr. Poirot lost his valise at the airport.,FALSE
+13,"ruckus, N",Unknown,a noisy and unpleasant disturbance,The ruckus caused by my neighbours disturbed my child's sleep.,FALSE
+17,"deluge, N",Old Fr.,a severe flood,The only survivors of the Biblical deluge were Noah and the occupants of his Ark. ,FALSE
+26,"queasy, Adj.",Old Fr.,feeling sick,Travellers by sea are bound to feel queasy due to the turbulence of the sea.,FALSE
+27,"ineptitude, N",L,"lacking skill or ability, incompetent",The team's poor performance is being blamed on the ineptitude of the coaching staff. ,FALSE
+28,"shrewd, Adj.",OE,showing good judgement,"Among the courtiers of Akbar's court, none was as shrewd as Birbal.",FALSE
+30,"knack, N",Unknown,a skill at performing a task,Raju is the family handyman since he has a knack for repairing things around the house.,FALSE
+31,"adroit, Adj.",Fr.,clever in using the hands or mind,The child was an adroit pianist at an early age. ,FALSE
+37,"subtle, Adj.",L,so delicate or imprecise as to be difficult to describe,Rounak could hardly make out the subtle changes in his son's behaviour since he joined hostel.,FALSE
+46,"malign, V",L,say unpleasant things about,Our competitors are trying to malign the good name of our company by spreading rumours.,FALSE
+47,"harass, V",Fr.,trouble someone by constant interference or bullying,The new boy was harassed so much by the seniors that he withdrew from school.,TRUE
+50,"despot, N",Gk.,a ruler with total power,"'The Last King of Scotland' is a film on Idi Amin, the despot of Uganda.",FALSE
+51,"rebut, V",Old Fr.,prove to be false,"In a debate competition, the contestants try to rebut each other's arguments.",FALSE
+53,"siege, N",Old Fr.,a military operation in which enemy forces surround and cut off supplies to capture a town or bldg.,"In the past, forts and castles were built to withstand every form of siege by the enemy. ",FALSE
+54,"binge, N",Unknown,a short period of uncontrolled eating or drinking,Mohan's wife finally left him as she was tired of Mohan's drinking binges.,FALSE
+55,"lynx, N",Gk.,a wild cat with a short tail and tufted ears,The lynx is confined to the cold desert of Ladakh and North Sikkim.,FALSE
+57,"broach, V",Old Fr.,raise a subject for discussion,She dreaded having to broach the subject of money with her father.,FALSE
+59,"acrid, Adj.",L,unpleasantly bitter,Our Chemistry teacher has taken ill due to the acrid fumes of the laboratory.,FALSE
+61,"exultant, Adj.",L,very happy and excited,The supporters let out an exultant cry when their team won the match. ,FALSE
+62,"hype, N",Unknown,excessive publicity,The Nano was launched with much hype and fanfare.,FALSE
+66,"genre, N",Fr.,a style or category of art or literature,"At Viswabharati, there is an expert faculty to teach every genre of art, music and drama.",FALSE
+67,"heist, N",N. Am.,a robbery,"In spite of having prior information about plans for the bank heist, the police did nothing.",FALSE
+70,"docile, Adj.",L,willing to accept control or instruction; submissive,The lamb is a docile animal.,FALSE
+74,"elicit, V",L,draw out,The new teacher tried his best to elicit a response from his class.,FALSE
+76,"cinnamon, N",ME,"the inner bark of a SE Asian tree used in cooking as a spice, esp to give flavour to sweet foods",The taste of the sweet dish was enhanced by adding some cinnamon sticks.,FALSE
+79,"clout, N",OE,a heavy blow,A clout on the head with the rifle butt was enough to kill the bear.,FALSE
+81,"aerate, V",L,introduce air into,The four miners lost their lives in spite of the best efforts to aerate the tunnel.,FALSE
+83,"plaque, N",Fr.,an ornamental tablet to commemorate a person or an event; disease of the gums,Several plaques were sold at the centenary celebrations.,FALSE
+88,"affront, N",Old Fr.,remark that causes offence,The clergy could not accept the affront made by the junior priest.,FALSE
+92,"erudite, Adj.",L,having knowledge,Dr. Radhakrishnan was erudite in both Indian philosophy and ethics.,FALSE
+93,"epitaph, N",Gk.,words written in memory of the person who has died,"His epitaph on the tombstone read, 'World's best father.'",FALSE
+100,"rampage, N",Unknown,violent behaviour; rush around in a wild and violent way,"The rumour of a bomb at the public meeting caused a rampage, killing several people.",FALSE
+101,"unkempt, Adj.",OE,having an untidy appearance,Pravakar was sent home as he came to school with unkempt hair.,FALSE
+102,"debacle, N",Fr.,complete failure,An immediate result of the debacle was that the head coach was sacked.,FALSE
+104,"pivotal, Adj.",Fr.,turning on a pivot; central in importance,The Prime Minister played a pivotal role in getting the treaty signed.,FALSE
+105,"scalpel, N",L,a knife with a small sharp blade,The frog was dissected with a scalpel in the laboratory.,FALSE
+106,"replete, Adj.",L,filled or well supplied with,The story is replete with examples from 'The Mahabharata'.,FALSE
+108,"insipid, Adj.",L,lacking flavour,I studied through the night drinking mugs of insipid coffee.,FALSE
+117,"petrify, V",L,paralysed with fear,I was petrified when the invigilator caught me cheating.,FALSE
+123,"arduous, Adj.",L,difficult and tiring,It was an arduous task for the little girl to carry pail after pail of water.,FALSE
+127,"cryptic, Adj.",Gk.,mysterious or obscure in meaning,He gave us a cryptic message to pass on.,FALSE
+140,"cursory, Adj.",L,hasty and therefore not thorough,The overnight report was written in a cursory manner.,FALSE
+141,"palette, N",Fr.,a thin board on which an artist mixes paint,MF Hussain's favourite palette was the one given him by Picasso.,FALSE
+142,"opulent, Adj.",L,showily rich and luxurious,The Shah of Iran lived an opulent life even while in exile.,FALSE
+144,"pliable, Adj.",Fr.,easily bent,The latest camera tripod is made of light-weight pliable material.,FALSE
+155,"chassis, N",Fr.,the base frame of a vehicle,The jeep's chassis was broken into two when it fell off the cliff.,FALSE
+156,"abysmal, Adj.",L,"extremely bad, horrible; very deep",India's batting performance was so abysmal that they lost by a huge margin of runs.,FALSE
+167,"lozenge, N",Old Fr.,a tablet of medicine that is sucked to soothe a sore throat,"After having made the speech, he popped a lozenge.",FALSE
+169,"embezzle, V",Old Fr.,steal money under one's control,India is still very backward because a large number of people continue to embezzle large sums of public money.,FALSE
+172,"forensic, Adj.",L,having to do with the use of scientific methods in the investigation of crime,The police cordoned the area off until the arrival of the forensic experts.,FALSE
+174,"brunette, N",Fr.,a woman or girl with dark brown hair,Maria stands out distinctly because she is a brunette.,FALSE
+180,"quandary, N",L,a state of uncertainty,I am in a quandary as to whether I should travel during the strike or not.,FALSE
+181,"caffeine, N",Fr.,substance found in tea and coffee which stimulates the central nervous system,Tea is a known stimulant since it contains caffeine.,FALSE
+183,"vestment, N",L,a robe worn by the clergy or members of the choir during service,The bishop presented the new priests with a vestment for their ordination.,FALSE
+184,"synopsis, N",Gk.,a brief summary,Richard has recently submitted a synopsis of his research theory.,FALSE
+188,"pheasant, N",Gk.,a large long-tailed game bird,India is home to 11 species of pheasants.,FALSE
+189,"berserk, Adj.",Old Norse,out of control with anger or excitement,The crowd went berserk smashing windows and overturning parked vehicles.,FALSE
+192,"accolade, N",Fr.,something given as a special honour,Sachin Tendulkar has won several accolades for his cricketing landmarks.,FALSE
+195,"penitent, Adj.",L,sorrow and regret for having done wrong,Lenny was penitent for having hurt his wife's feelings.,FALSE
+203,"abattoir, N",Fr.,a slaughter-house,It is a sad sight to see old and weary buffaloes marched to the abattoir.,FALSE
+210,"ricochet, V",Fr.,rebound from a surface after striking it with a blow,The bullet ricocheted from the concrete wall and struck an innocent bystander.,FALSE
+224,"machismo, N",Mex-Sp.,strong or aggressive male pride,The WWE is a platform for the wrestlers to display their machismo.,FALSE
+226,"bequeath, V",OE,leave to someone by a will,The rich grandmother bequeathed all her wealth to her only grandson.,FALSE
+232,"assiduous, Adj.",L,showing great care and thoroughness,She is assiduous in her duty as the President's PA.,FALSE
+233,"vestigial, Adj.",L,forming a very small remaining part,The appendix is a vestigial organ.,FALSE
+234,"chauffeur, N",Fr.,a person employed to drive a car; be a driver for,Large hotels employ chauffeurs to drive their guests.,FALSE
+241,"synagogue, N",Gk.,a building where a Jewish assembly meets for religious worship,The Rabbi was last seen leaving the synagogue.,FALSE
+242,"cacophony, N",Gk.,a harsh mixture of sound,Much of what passes off as music is really cacophony.,FALSE
+247,"manoeuvre, N",Fr.,a movement or series of moves,The sport of gymnastics involves several skilful manoeuvres.,FALSE
+254,"reiterate, V",L,say again,The participants wanted the announcer to reiterate the rules.,
+256,"limousine, N",Fr.,a large luxurious car,The newly wed couple arrived in a limousine.,FALSE
+258,"espionage, N",Fr.,the practice of spying or of using spies,The Cold War was an era when espionage thrived.,FALSE
+259,"boulevard, N",Fr.,"a wide street, typically one lined with trees",The newly wed couple walked down the churchyard boulevard towards the waiting car.,FALSE
+262,"soliloquy, N",L,a speech in a play when a character speaks his thoughts aloud,'To be or not to be' is one of the most famous of Shakespearean soliloquies.,FALSE
+270,"sycophant, N",Gk.,a person who flatters someone important to try to gain favour with them,Most politicians in India are surrounded by sycophants.,FALSE
+274,"supersede, V",L,take the place of,Cellular phones have superseded landline phones as the preferred mode of communication.,FALSE
+277,"ambiguous, Adj.",L,not clear or decided; (of Language) having more than one meaning,"The Chairman made an ambiguous statement, leaving the board members guessing.",FALSE
+298,"blaspheme, V",Gk.,speak irreverently about God or sacred things,"Salman Rushdie is supposed to have blasphemed the name of God in his novel, 'The Satanic Verses'.",FALSE
+304,"ingenious, Adj.",L,"clever, original and inventive","When it was invented by Edison, the bulb was an ingenious device.",FALSE
+308,"gazetteer, N",Italian,a geographical index or dictionary,She consulted a gazetteer to find the small village mentioned in the old letter.,FALSE
+310,"appraisal, N",Fr.,the action of assessing; a formal assessment of an employee's performance,She was honest in her appraisal of her team's chances.,FALSE
+317,"champagne, N",Fr.,"a white sparkling wine from northeastern France, often drunk at special occasions","After India's win at the World Cup, the champagne flowed abundantly.",FALSE
+319,"abstemious, Adj.",L,taking care to limit one's intake of food or alcohol,He remains healthy in his old age due to the abstemious diet that he has followed. ,FALSE
+320,"cubicle, N",ME,a small room that is made by separating off part of a larger room,The cubicles in cyber-cafes provide enough privacy to the customers.,FALSE
+324,"diminutive, Adj.",L,extremely small; (of a word) used to convey smallness,The dog's diminutive dimensions surprised everyone.,FALSE
+325,"rejuvenate, V",L,make to look younger,I go to Sandakphu every year to rejuvenate my soul.,FALSE
+326,"allegiance, N",Old Fr.,loyalty to a person of a higher status,Millions of Roman Catholics throughout the world owe allegiance to the Pope in Vatican City. ,FALSE
+327,"rendezvous, N",Fr.,a meeting at an agreed time and place,My rendezvous with Sharon at Glenary's yesterday failed to take place because of the general strike.,FALSE
+331,"mayonnaise, N",Fr.,a thick creamy dressing made from egg yolk and vinegar,A liberal dose of mayonnaise sauce enhanced the taste of the sandwich.,FALSE
+349,"lacklustre, Adj.",Unknown,lacking in energy or inspiration,The Indian hockey team put up a lacklustre performance.,FALSE
+355,"malevolent, Adj.",L,wishing evil to others,Witches are generally portrayed in movies and cartoons as malevolent women.,FALSE
+358,"remittance, N",L,a sum of money sent in payment,The remittance is short by a thousand rupees.,FALSE
+363,"chauvinism, N",Fr.,"extreme or aggressive support for one's own country, cause, group or sex",The club is a bastion of male chauvinism.,FALSE
+368,"incendiary, Adj.",L,designed to cause fire,The fire in the departmental store was caused by an incendiary bomb.,FALSE
+383,"euphonious, Adj.",Gk.,sounding pleasant,Richard played a euphonious tune on his guitar.,FALSE
+384,"equestrian, Adj.",L,relating to horse-riding,"Of all the equestrian events at the Olympics, show jumping is the most entertaining.",FALSE
+386,"silhouette, N",Fr.,the dark shaped outline of someone or something seen against a lighter background,"In many of his movies, Batman makes his appearance on screen as a silhouette.",FALSE
+387,"eucalyptus, N",L,"an evergreen Australian tree valued for its wood, gum, oil and resin",The path was lined with eucalyptus trees.,FALSE
+388,"meningitis, N",Gk.,disease in which the meninges become inflamed owing to infection,Meningitis is a common disease seen in the tropics.,FALSE
+391,"susceptible, Adj.",L,likely to be influenced or harmed by a particular thing,Leos are said to be susceptible to flattery.,FALSE
+394,"commemorate, V",L,honour the memory of,A postage stamp was released to commemorate the first ascent of Kanchenjunga.,FALSE
+395,"haemorrhage , N",Gk.,escape of blood from a burst blood vesssel,The gentleman suffered a brain haemorrhage when he fell.,FALSE
+399,"counterfeit, Adj.",Old Fr.,made as exact imitation of something valuable so as to deceive,About two lakh rupees of counterfeit notes was seized by the police.,FALSE
+402,"acrimonious, Adj.",L,angry and bitter,The acrimonious exchanges between the opponents suddenly turned violent.,FALSE
+403,"corroborate, V",L,give support to,The witness corroborated the boy's account of the murder.,FALSE
+416,"camaraderie, N",Fr.,mutual trust and friendship between people,The secret of the team's success was its camaraderie.,FALSE
+420,"genealogist, N",Gk.,a person who studies the lines of descent from an ancestor,The genealogist reached Africa to research on Zulu ancestry.,FALSE
+421,"bourgeois, Adj.",Fr.,of or characteristic of the middle class,The bourgeois families of our locality travel to Europe every winter.,FALSE
+425,"dilapidated, Adj.",L,in a state of disrepair or ruin,"Due to lack of funds, the historical fort lies in a dilapidated condition.",FALSE
+435,"incorrigible, Adj.",L,having bad habits that cannot be changed,Rakesh is an incorrigible liar.,FALSE
+446,"contemptuous, Adj.",L,showing contempt,Nobody likes contemptuous people.,FALSE
+457,"surveillance, N",Fr.,close observation of a suspected spy or criminal,The surveillance camera caught John stealing jewellery from the store.,FALSE
+463,"entrepreneur, N",Fr.,a person who makes money by starting new businesses,The government is giving high subsidies for small scale entrepreneurs.,FALSE
+468,"unassailable, Adj.",L,"unable to be attacked, questioned or defeated",Tiger Woods took an unassailable lead in the tournament.,FALSE
+481,"repercussion, N",L,"the consequences of an event or action, usually bad or unpleasant",It is evident that the construction of dams has had grave repurcussions across the entire region. ,FALSE
+494,"quintessential, Adj.",L,perfect; most important,Rambo is the quintessential tough guy.,FALSE
+496,"commensurate, Adj.",L,equal in size or proportion,The salary paid will be commensurate with experience.,FALSE
+499,"inconsequential, Adj",Unknown,not important,Do not waste time on inconsequential details.,FALSE
+506,"nemesis, N",Gk.,a means of deserved and unavoidable punishment or downfall,"In the Ramayana, Ram is Ravana's nemesis.",FALSE
+509,"uproarious, Adj.",Dutch,very noisy; very funny,It was impossible to hold a decent conversation in the uproarious atmosphere of the restaurant-cum-bar.,FALSE
+514,"ostentatious, Adj.",L,"showing off, pretentious display",The IPL has become a platform for the ostentatious display of wealth.,FALSE
+515,"clandestine, Adj.",L,secret,It is rumoured that the two opposition leaders had a clandestine meeting at a remote farmhouse.,FALSE
+519,"voracious, Adj.",L,wanting or devouring great quantities of food,The legendary Bhim had a voracious appetite for 'laddoos'.,FALSE
+522,"frivolous, Adj.",L,"not having any serious basis, purpose or value",The frivolous nature of the youth today is a matter of concern.,FALSE
+524,"amorous, Adj.",L,"showing, feeling or relating to love",She rejected his amorous advances.,FALSE
+525,"belligerent, Adj.",L,hostile and aggressive,The hooligans were in a belligerent mood after their team lost the match.,FALSE
+526,"amenable, Adj.",Old Fr.,open and responsive to suggestion; easily persuaded or controlled,It is easy to work under Mr. Smith's supervision because he is an amenable person.,FALSE
+529,"dishevelled, Adj.",Old Fr.,untidy; disordered,"After the fight, both the boys appeared dishevelled.",FALSE
+531,"euphoric, Adj.",Gk.,"feeling extremely happy, excited, or overjoyed",The entire school is euphoric as they were crowned champions at the Inter-School athletics meet.,FALSE
+532,"diffident, Adj.",L,modest or shy because of a lack of self-confidence,Who would have thought that the diffident boy would grow up to be one of the most well-known actors?,FALSE
+534,"decorous, Adj.",L,in keeping with good taste and propriety; polite and restrained,One is expected to be decorous in public places.,FALSE
+545,"debris, N",Fr.,scattered items or pieces of rubbish,"After the school fete was over, we helped clean up the debris.",FALSE
+546,"nausea, N",Gk.,a feeling of sickness and wanting to vomit,Scenes of the bomb blast caused nausea among the viewers.,FALSE
+548,"cuisine, N",Fr.,a style of cooking; food served in a restaurant,The Park in Darjeeling is famous for serving authentic Thai cuisine.,FALSE
+549,"chilblain, N",Unknown,"a painful, itchy swelling on hands or feet caused by exposure to cold",Many children who come to study in Darjeeling suffer from chilblain due to the cold weather. ,FALSE
+554,"stalwart, Adj.",Scots,"loyal, reliable and hard-working",Satish is a stalwart supporter of the Congress Party.,FALSE
+555,"paunch, N",Old Fr.,a stomach that is large or sticks out,Mr. Banerjee's paunch makes it difficult for him to move about.,FALSE
+556,"sabotage, V",Fr.,deliberately destroy or damage,My mother sabotaged my plan to go for a ride with friends by puncturing the tyres of my bike.,FALSE
+559,"kaleidoscope, N",Gk.,a tube containing mirrors and pieces of coloured glass; a constantly changing pattern,A kaleidoscope works on the principle of reflection of light.,FALSE
+560,"treacherous, Adj.",Old Fr.,unable to be trusted; having hidden or unpredictable dangers,"In the field of business and politics, treacherous acts are commonplace.",FALSE
+561,"claustrophobic, Adj.",L,suffering from an extreme fear of being in an enclosed space,"The narrow and crowded streets, the congested marketplace and the unplanned buildings gave the town a claustrophobic atmosphere.",FALSE
+564,"therapeutic, Adj.",Gk.,relating to the healing of diseases; having a good effect on the body or mind,Listening to certain kinds of music is believed to have a therapeutic effect on the body.,FALSE
+565,"tariff, N",Italian,a tax to be paid; a table of fixed charges,We cannot stay at that hotel because the tariff is beyond our budget.,FALSE
+569,"stupefy, V",L,make stupid or insensible,The wild cat was stupefied by the blinding headlights of the car.,FALSE
+571,"spectre, N",Fr.,a ghost; a possible unpleasant or dangerous occurrece,Banquo's spectre disrupted Macbeth's party.,FALSE
+573,"predecessor, N",L,a person who held a job or office before the current holder,The present Headmaster has to rectify the mistakes that his predecessor had committed.,FALSE
+578,"holocaust, N",Gk.,destruction or slaughter on a mass scale esp. of the Jews under the Nazi regime,'Schindler's List' is a touching movie on the survivors of the holocaust.,FALSE
+591,"tranquil, Adj.",Fr.,free from disturbance; calm,The boat floated on the tanquil water of the lake. ,FALSE
+592,"cartridge, N",Fr.,"a container holding film, ink or other item; a casing for a charge and a bullet or shot for a gun",The empty cartridge shells were collected to be filled and reused.,FALSE
+595,"carrion, N",Old Fr.,the decaying flesh of dead animals,Vultures and crows feed on carrion.,FALSE
+598,"conciliate, V",L,make calm or content; mediate in a dispute,The hotel manager conciliated the angry guest by offering him an extra bottle of wine.,FALSE
+600,"odyssey, N",Homer,long eventful journey,"The novel, 'Huckleberry Finn' is a record of the young hero's odyssey down the Mississippi river.",FALSE
+602,"idyllic, Adj.",Gk.,"very happy, peaceful or beautiful",Many Bollywood songs have been shot in idyllic locations in Switzerland.,FALSE
+605,"indigenous, Adj.",L,originating or occurring naturally in a place; native,The Lepchas are regarded as the indigenous people of the Darjeeling hills and Sikkim.,FALSE
+606,"lustre, N",Fr.,a soft glow or shine; prestige or honour,Shampoo advertisements claim that using their products will give lustre to our hair.,FALSE
+607,"complicity, N",Old Fr.,involvement with others in an unlawful activity,Pranay's complicity with Sagar's gang in the smuggling of drugs was proved beyond doubt.,FALSE
+609,"gruesome, Adj.",Scot.,very unpleasant and horrifying,Gruesome photographs of the bodies at the accident site were uploaded in the internet.,TRUE
+614,"erroneous, Adj.",L,incorrect,The umpire's erroneous judgement of the offside goal cost us the match.,FALSE
+618,"misdemeanour, N",Old Fr.,a minor wrong-doing,Rajeev was made to stand outside class because his failure to complete his homework was considered a misdemeanour.,FALSE
+619,"migraine, N",Fr.,a severe headache often accompanied by nausea and disturbed vision,I could not attend school yesterday due to migraine.,FALSE
+621,"masquerade, N",Fr.,a pretence; a ball at which those attending wear masks,His masquerade at the party as a rich businessman did not last for long since he was recognised as the neighbourhood loafer.,FALSE
+626,"malodorous, Adj.",L,smelling very unpleasant,The malodorous latrines of the school caused great embarrassment when the visitors came.,FALSE
+627,"nuisance, N",Old Fr.,a person or thing causing annoyance or difficulty,"Since the upright bureaucrat was proving a nuisance, he was transferred to a remote district by the political establishment.",FALSE
+630,"pistachio, N",Gk.,"a small nut with an edible pale green kernel, the seed of an Asian tree",Some of the gift packs that are exchanged at Indian marriage engagements invariably contain pistachios because they are considered a delicacy.,FALSE
+631,"piteous, Adj.",Old Fr.,deserving or arousing pity,"In the cold night outside, the puppy's piteous cry went unheard by its owner.",FALSE
+632,"juggernaut, N",Sanskrit,a large heavy vehicle,The Shaktiman trucks owned by the army are juggernauts.,FALSE
+639,"impervious, Adj.",L,not allowing fluid to pass through; unable to be affected by,The dictator was impervious to the suffering of his subjects.,FALSE
+644,"fiend, N",OE,an evil spirit; a very wicked or cruel person,"In the 'Chota Bheem' series, little Bhim fights against and slays fiends.",FALSE
+645,"revulsion, N",L,a feeling of disgust or horror,She was struck with revulsion at the sight of the dead animal. ,FALSE
+648,"genocide, N",Gk.,the deliberate killing of a very large number of people from a particular ethnic group or nation,The most infamous genocide till date is that of the Jews under Hitler's Nazi regime.,FALSE
+650,"ascension, N",L,the action of ascending in status; the ascent of Christ into heaven after the Resurrection,His ascension from an ordinary village boy to the Prime Minister of the nation is like a fairy tale.,FALSE
+651,"deferential, Adj.",L,respectful,Devendra was so deferential to his political bosses that they rewarded him by awarding him a huge contract.,FALSE
+652,"defecate, V",L,discharge waste matter from the bowels,"In the wild, animals often defecate in specific areas to mark their territory. ",FALSE
+657,"ominous, Adj.",L,suggesting that something bad is going to happen,I think it's rather ominous that they haven't replied to your letter.,FALSE
+661,"grotesque, Adj.",Italian,comically or repulsively ugly or distorted; shocking,TV channels nowadays blur grotesque images so that they do not cause revulsion in their viewership.,FALSE
+662,"mutineer, N",L,"a person, esp. a soldier or sailor, who rebels against authority","After the mutineers were overpowered and captured, they were court martialled.",FALSE
+663,"incarcerate, V",L,to imprison or to confine in a place,Thousands of freedom fighters were incarcerated by the British without a proper trial.,FALSE
+664,"ascetic, N",Gk.,a strictly self-disciplined person who avoids any pleasures or luxuries,There are many ascetics in India.,FALSE
+665,"persuasive, Adj.",L,good at making someone do or believe something; providing sound reasoning or argument,Siddharth was so persuasive that I went along with his foolish plan.,FALSE
+674,"heron, N",Old Fr.,fresh water wading bird,Herons are a common sight in the paddy fields of Northern India.,FALSE
+694,"forfeit, V",Old Fr.,give somethin up; take away something as a penalty; be deprived of something,The Pakistani fast bowler had to forfeit two matches due to his misconduct with the umpire.,FALSE
+696,"cappuccino, N",Italian,coffee with milk made frothy with pressurized steam,Cappuccino coffee is a popular drink in Milan.,FALSE
+705,"tortuous, Adj.",L,full of twists and turns,The Ganges follows a long tortuous path among the mountains before becoming a calm and still river.,FALSE
+711,"perseverance, N",L,the quality that allows someone to continue trying,Edison is famous among scientists for his hardwork and perseverance.,FALSE
+747,"turnstile, N",Unknown,a mechanical gate with revolving arms that allows only one person at a time to pass through,Suresh stood at the turnstile and begged the narrator not to board the train.,FALSE
+750,"pandemonium, N",Milton,uproar or confusion,The announcement of the cancellation of all flights due to inclement weather caused pandemonium at the airport.,FALSE
+753,"girdle, N",OE,a belt or cord worn around the waist,The passer-by removed a copper coin from his girdle and gave it to the old man.,FALSE
+786,"oxymoron, N",Gk.,a phrase that combines two words that seem to be opposite of each other,"""Bitter sweet memory"" is an example of an oxymoron.",FALSE
+790,"buoyant, Adj.",Fr.,"floating, able to float",Salt water (Dead Sea) is more buoyant than fresh water.,FALSE
+792,"eavesdrop, V",ME,listen secretly to what other people are saying,We caught him eavesdropping on our conversation.,FALSE
+800,"etiquette, N",Fr.,the formal rules of correct or polite behaviour in society,"If I had come here without wearing a formal dress and tie, it would have shown my lack of etiquette.",FALSE
+804,"mnemonic, N",L,"a word, sentence, poem or a tool that helps you to remember something",The use of mnemonics helps us to remember a lot of things.,FALSE
+805,"abscond, V",L,to escape from a place which you are not allowed to leave without permission; to leave secretly,She absconded from every children's home that they placed her in.,FALSE
+807,"acrylic, Adj.",L,made of a substance produced by chemical processes from a type of acid,Acrylic colours are commonly used to paint houses.,FALSE
+809,"chandelier, N",Fr.,"a large, round frame with branches that hold lights or candles usually hung from the ceiling",The most attractive thing in the grand palace was the crystal chandelier.,FALSE
+811,"cologne, N",German,a type of light perfume,"As he entered, the smell of his cologne filled the room.",FALSE
+813,"delectable, Adj.",ME,"(of food or drink) extremely pleasant to taste, smell or look at","As I walked down Baker's Street, the delectable smell of freshly baked bread entered my nostrils and watered my mouth.",FALSE
+814,"culinary, Adj.",L,connected with cooking or food,"When guests visit the house during festivals, one's culinary skills are put to test.",FALSE
+819,"pestilence, N",ME,any infectious disease that spreads quickly and kills a lot of people,"After years of war and pestilence, few people remained in the city.",FALSE
+824,"anachronism, N",Gk.,"a person, a custom or an idea that seems old-fashioned and does not belong to the present",The monarchy is seen by many people as an anachronism in the modern world.,FALSE
+827,"boutique, N",Fr.,a small shop selling fashionable clothes or expensive gifts,Several boutiques in our town had to shut down since they could not compete with the large departmental stores that began to open for business.,FALSE
+834,"emissary, N",L,a person who is sent to deliver an official message or to perform a special task,The king's special emissary was sent to deliver the top secret message.,FALSE
+836,"estranged, Adj.",Old Fr.,no longer living with one's husband or wife; no longer friendly or in contact with somebody,She is attempting to contact her estranged husband to break the news.,FALSE
+841,"embellish, V",ME,to make something more beautiful by adding decorations to it,The huge carved door was embellished with the flat-owner's name in brass letters.,
+843,"flippant, Adj.",Unknown,not showing a serious or respectful attitude,You can't afford to be flippant about such serious matters.,FALSE
+844,"gesticulate, V",L,to move hands and arms to attract attention or make somebody understand what you are saying,He shouted and gesticulated from the other side of the busy street.,FALSE
+845,"assent, N",ME,official agreement to or approval of somethinf,The director has given her assent to the proposals.,FALSE
+847,"chisel, N",ME,"a tool with a sharp flat edge at one end used for shaping wood, stone or metal",The carpenter used a chisel to carve design into the wooden frame.,FALSE
+849,"deuce, N",Old Fr.,When both players in tennis have scored 40 each and one must win two points consecutively to win,It took a long time to complete the game since the deuce could not be broken by both players.,FALSE
+850,"delinquent, Adj.",L,showing a tendency to commit crimes (esp. of young people and their behaviour),The delinquent teenagers robbed the bank.,FALSE
+851,"desecrate, V",L,to damage a holy place or thing or treat it without respect,Some anti-social elements have desecrated the ancient temple.,FALSE
+853,"discrete, Adj.",ME,independent of other things of the same type,The organisms can be divided into discrete categories.,FALSE
+855,"effervescent, Adj.",L,"excited, enthusiastic and full of energy; liquid having or producing small bubbles of gas","Generally, the anchors of TV shows are effervescent personalities.",FALSE
+858,"grandeur, N",Fr.,the quality of being great and impressive in appearance,The grandeur of the Kanchenjunga from Darjeeling is unsurpassed.,FALSE
+860,"annotate, V",L,"to add notes to a book or text, giving explanations or comments","If the plays of Shakespeare are not annotated, they are difficult to follow.",FALSE
+864,"circuitous, Adj.",L,route or journey that is long and not direct,Taxi drivers in cities take a circuitous route to the passenger's destination to charge more fare than usual.,FALSE
+866,"benign, Adj.",ME,"kind and gentle, not hurting anybody; tumours not dangerous or likely to cause death",You would never have guessed his intentions from the benign expression on his face.,FALSE
+868,"conspicuous, Adj.",L,easy to see or notice; likely to attract attention,Mary's red hair always made her conspicuous in school.,FALSE
+870,"gregarious, Adj.",L,liking to be with other people; sociable,She is very outgoing and gregarious.,FALSE
+871,"farcical, Adj.",Fr.,ridiculous and not worth taking seriously,The trials conducted by kangaroo courts are farcical.,FALSE
+874,"ignominious, Adj.",Fr.,that makes or should make you feel ashamed; humiliating,Brazil's ignominious defeat in the World Cup semi-final to Germany will be talked about for many more years to come.,FALSE
+876,"memorabilia, N",L,"things that people collect because they once belonged to someone famous or to place, event, etc.",I own a pair of gloves tha Sourav Ganguly wore and they are a treasured memorabilia.,FALSE
+877,"analogous, Adj.",Gk.,alike or similar in some way to another thing or situation,Sleep has often been thought of as being in some way analogous to death.,FALSE
+886,"intuitive, Adj.",L,ideas obtained by using feelings rather than by considering the facts,The fisherman had an intuitive sense of where a large catch of fish could be found.,FALSE
+887,"asphalt, N",ME,a thick black sticky substance used esp for making the surface of roads,The construction of the road is held up due to the shortage of asphalt.,FALSE
+892,"colossal, Adj.",Fr.,extremely large,There are some colossal statues of Hindu and Buddhist deities in Sikkim.,FALSE
+893,"corduroy, N",Unknown,strong soft cotton cloth with a pattern of raised parallel lines on it,I have recently purchased a corduroy jacket.,FALSE
+894,"eerie, Adj.",ME,"strange, mysterious and frightening",I had an eerie feeling that I was not alone in the room.,FALSE
+897,"heinous, Adj.",ME,morally very bad,Hitler was responsible for the heinous crimes that were committed against Jews in Europe.,FALSE
+898,"incongruous, Adj,",L,strange and not suitable in a particular situation,Her strange attire made her an incongruous figure in the formal atmosphere of the party.,FALSE
+899,"courteous, Adj.",ME,polite esp in a way that shows respect,The hotel staff are friendly and courteous.,FALSE
+900,"confetti, N",Italian,small pieces of coloured paper thrown at weddings or at special events,It has become a custom to shower the winners of a sporting event with confetti soon after they are awarded the trophy.,FALSE
+904,"incontrovertible, Adj.",,impossible to deny or disprove,The incontrovertible evidence at the crime scene led to the arrest of the criminal. ,
+905,"homogeneous, Adj.",L,made up of the same or similar kind or nature,"Since all the spellers are high school students, we can say that this is a homogeneous group. ",
+907,"evanescent, Adj.",L,"soon pass out of sight, memory or existence; quickly fading or disappearing",The evanescent rainbow was quickly captured by the photographer.,
+915,"abrogate, V",L,to end or cancel something in a formal and official way,History books tell us that the practice of Sati was abrogated by Lord William Bentick. ,
+916,"acumen, N",L,the ability to think clearly and make good decisions,The business acumen of Dhirubhai Ambani led to the successful foundation of the Reliance Group of Industries. ,
+919,"stylus, N",L,a tool used long ago for writing; a small tool used to write or touch buttons on a computer,Most of the ancient scriptures were painstakingly written using a stylus. ,
+925,"usurp, V",ME,to take and keep power in a forceful or violent way without the right to do so,Macbeth is a good example of someone who usurped power from the rightful ruler and his heirs. ,
+928,"tempestuous, Adj.",ME,full of strong emotions such as anger or excitement; affected by a violent storm,The decade leading upto the indepence of India was a tempestuous one. ,
+931,"puppeteer, N",ME,a person who uses puppets in performances to entertain people.  ,Many talent shows on TV feature some skilful puppeteers. ,
+936,"irrevocable, Adj.",ME,not capable of being changed; impossible to revoke,She has made an irrevocable decision. ,
+937,"hieroglyph, N",Fr.,written character that looks like a picture,The hieroglyphs of Egypt are yet to be deciphered. ,
+939,"flamboyant, Adj.",Fr.,having a very noticeable quality that attracts a lot of attention,Virat Kohli is a flamboyant batsman. ,
+941,"extraneous, Adj.",L,not forming a necessary part of something; unimportant,She sped up the process by eliminating all extraneous steps. ,
+942,"enunciate, V",L,"pronounce words or parts of words clearly; make a clear statement of ideas, beliefs, etc.",It is important for the pronouncer to enunciate the words clearly for the benefit of the spellers. ,
+943,"debonair, Adj.",ME,"fashionable, attractive, confident (of a man)",Filmstars are usually debonair men. ,
+944,"entourage, N",Fr.,a group of people who go with and assist an important person,Traffic was either halted or diverted to allow the VIP and his entourage to pass. ,
+946,"circumspect, Adj.",ME,wary and unwilling to take risks,"They were circumspect, observing the dog from a safe distance. ",
+947,"menagerie, N",Fr.,a collection of animals kept especially to be shown to the public,The living room was furnished with a menagerie of rare creatures. ,
+948,"intrepid, Adj.",Fr.,fearless,Bear Grylls is an intrepid adventurer. ,
+952,"inveterate, Adj.",L,habitual; having a habit or interest that is unlikely to change,The inveterate gambler has lost all his savings. ,
+954,"ambit, N",ME,"bounds, limit",Vocational education is not within the ambit of most school systems in India. ,
+955,"cassock, N",Fr.,a long gown worn by priests,"Father Peter's clean, white cassock was muddied by the path he walked along. ",
+963,"effluent, N",L,flowing out; liquid waste or sewage discharged into a water body,The effluent from the factory was dumped into the river.,
+964,"effigy, N",Fr.,sculpture or model of a person,An effigy of the unpopular leader was burnt in the public square.,
+972,"mantelpiece, N",ME,the shelf above a fireplace and the decorative pieces on the sides of the fireplace,The award that Suyog won for winning the Spelling Contest is proudly displayed on the mantelpiece. ,
+973,"foreseeable, Adj.",Unknown,being such as may be reasonably anticipated; something that can be forecast,There is hope that the water crisis in Darjeeling will be solved in the foreseeable future. ,
+978,"spaghetti, N",Italian,"pasta in the shape of long, thin strands",I was so hungry that I gobbled up the spaghetti in no time. ,
+981,"precinct, N",L,"an area with a designated boundary; In N. America, a district for policing",Chowrasta in Darjeeling is a precinct that is out of bounds for vehicles. ,
+982,"mortgage, N/V",L,a legal agreement by which a bank lends money against debtor's property,My new flat is mortgaged to the State Bank of India in Darjeeling. ,
+987,"ukulele, N",Hawaiian,a small four stringed guitar of Hawaiian origin,He is a proficient ukulele player. ,
+988,"kleptomania, N",Gk.,"a recurrent desire to steal, without regard for need or profit",The rich filmstar is visiting a psychiatrist to cure herself of kleptomania. ,
+989,"plectrum, N",Gk.,a thin flat piece of or other flexible material used to pluck the strings of a musical instrument,"Without a plectrum to play the guitar with, the school guitarist felt handicapped. ",
+994,"pageant, N",ME,public entertainment consisting of a procession of people in colourful costumes; a series of interesting and varied events,Various pageants were organised across the city in honour of the hero's return home. ,
+995,"paraffin, N",German,"a flammable waxy obtained from petroleum, used for sealing, waterproofing, candle-making",The lamp was kept burning throughout the night with paraffin. ,
+1001,"mercurial, Adj.",L,subject to sudden or unpredictable changes of mood or mind; containing mercury,Prayag could not retain his place on the team due to his mercurial temperament. ,
+1009,"umpteenth, Adj.",Unknown,number used to emphasize that something has happened on many other occasions,She was so agitated that she checked her watch for the umpteenth time. ,
+1014,"dutiable, Adj.",Old Fr.,things on which customs or other taxes have to be paid,The Customs officials at the airport seized all the dutiable goods that I had brought from my tour of Europe. ,
+1017,"sibilant, Adj./N",L,making or characterised by a hissing sound ,Sherpa is a word that has a sibilant beginning. ,
+1019,"ravenous, Adj",Old Fr.,extremely hungry,I had been out all day and I was ravenous. ,
+1020,"ornate, Adj.",L,elaborately or highly decorated,The ornate carvings of the Taj Mahal continue to fascinate millions of viewers world-wide. ,
+1026,"quorum, N",L,minimum number of members that must be present for the proceedings of a meeting to be valid,The meeting was adjourned due to a lack of quorum. ,
+1027,"indulgence, N",L,the act of allowing oneself to enjoy the pleasure of; involvement in an activity,The indulgence of his grandparents has spoiled little John who is turning into a brat. ,
+1028,"mystical, Adj.",Gk.,relating to religious or spiritual truths that are beyond the intellect,I could feel the presence of mystical powers when the God-man entered the room. ,
+1032,"amulet, N",L,"an ornament or small piece of jewellery thought to give protection against evil, danger, or disease",I wear an amulet given me by a holy man who has assured that it will ward off the evil eye. ,
+1037,"reprehensible, Adj.",L,wrong or bad and deserving condemnation,His reprehensible behaviour towards his lady colleagues at the office was reported to his boss. ,
+1041,"riotous, Adj.",Old Fr.,marked by or involving public disorder; characterized by wild and uncontrolled behaviour,The riotous crowd destroyed a lot of public property before the police could restrain them. ,
+1042,"sumptuous, Adj.",L,splendid and expensive looking; lavish,We enjoyed a sumptuous meal at the wedding party. ,
+1043,"synchronous, Adj.",Gk.,existing or occurring at the same time,The synchronous movements of the ballet dancers were beautiful to watch. ,
+1050,"fuselage, N",Fr.,the main body of an aircraft,"When the aeroplane crash-landed, the fuselage broke into two halves. ",
+1052,"cadence, N",Italian,rise and fall in pitch of the voice; sequence of notes comprising the close of a musical phrase,The girl's recitation of the poem was musical due to her measured cadence. ,
+1054,"musketeer, N",Fr.,a soldier armed with a musket; member of the household troops of the French king,The Three Musketeers' by Alexandre Dumas is a popular story book found in school libraries around the world. ,
+1056,"plasticine, N",English,a soft modelling material used esp by children,Children in nursery schools are given plasticine to make shapes out of. ,
+1057,"extricate, V",L,free someone or something from a difficulty,He tried to extricate himself from the responsibilities of running the Club. ,
+1069,"impeccable, Adj.",L,without mistakes or faults,Her English writing skills are impeccable. ,
+1070,"impromptu, Ad/Av",L,done without preparation or planning,An impromptu press conference was held to explain the Government's stand on the issue. ,
+1081,"Renaissance, N",L,"revival of art, architecture, literature under the influence of classical models",Leonardo da Vinci was a child of the Renaissance. ,
+1090,"incision, N",L,a surgical cut made in skin or flesh,The appendix was removed by an abdominal incision.,
+1107,"vivacious, Adj.",L,attractively lively and animated esp of a woman,The vivacious lady was the star of the party. ,
+1114,"climactic, Adj.",English,acting as a culmination to a series of events; forming an exciting climax,"In the film's climactic scene, the hero is fatally injured by the villain. ",
+1118,"equitable, Adj.",Fr.,fair and impartial,"The education system in our country strives to provide an equitable education to all students, regardless of their background. ",
+1120,"cravat, N",Fr.,a band or scarf worn around the neck by men ,He looked smart with the cravat tucked under the collar of his shirt. ,
+1123,"fraudulent, Adj.",L,"obtained, done by or involving deception esp. criminal deception",The businessman's fraudulent dealings were discovered by the Income Tax officials.,
+1127,"ally, N/V",L,"a person, organisation or state that cooperates with another for an activity",He was forced to dismiss his closest political ally. ,
+1128,"regime, N",L,"a government, esp an authoritarian one",He spent five years in prison for his opposition to the regime. ,
+1131,"shrivel, V",Unknown,"to become dry and wrinkled from heat, cold, or old age",The plants in the garden shrivelled due to lack of water. ,
+1133,"guer/rilla, N/Adj.",Spanish,a member of a small independent group fighting against the state,Half the country was controlled by guerrillas. ,
+1139,"intractable, Adj.",L,(used about a person or problem) extremely difficult to control or deal with,The intractable problem of rising prices has severely affected the poor. ,
+1144,"accordion, N",German,musical instrument played by pressing buttons while stretching and squeezing it,Nobody could play the accordion like Aryan could. ,
+1145,"encumbrance, N",Fr.,something that causes a burden or difficulty,"Without the encumbrance of a heavy backpack, I could sprint along the trail. ",
+1146,"meagre, Adj.",L,small in quantity and poor in quality,They were forced to supplement their meagre income by selling vegetables in the evenings. ,
+1154,"diaphragm, N",Gk.,layer of muscle that separates the lungs from the stomach area ,The yoga expert taught the students to breathe out from the diaphragm. ,
+1157,"tumultuous, Adj.",L,"loud, excited, and emotional; involving violence, confusion, or disorder",The victorious team were given a tumultuous welcome. ,
+1162,"howdah, N",Urdu,a seat for riding on the back of an elephant,I kept slipping off the howdah as I rode through the jungle. ,
+1168,"superfluous, Adj.",L,unnecessary; more than required or needed,He cleared all the superfluous things from his desk to make room for the new computer. ,
+1174,"recluse, N",Old Fr.,a person who avoids other people and lives alone,"Tired of cities and crowds, he decided to go live by himself in the woods as a recluse. ",
+1192,"omniscient, Adj.",L,knowing everything,God is omniscient.,
+1195,"quantifiable, Adj.",L,"able to be expressed as an amount, quantity, or numerical value",Progress reports can give quantifiable information regarding how well students are performing in tests.,
+1196,"tenacious, Adj.",L,tending to keep a firm hold of something; not giving up easily,His life was saved because of his tenacious grip on the rope.,
+1198,"Achilles, N",Gk.,the greatest warrior among the Greeks in the Trojan War; tendon joining calf muscles to the heel bone,I am trying to lose weight but ice cream is my Achilles' heel.,
+1202,"protrusion, N",L,something that extends beyond or above a surface,A protrusion of rocks jutted from the mountainside.,
+1203,"loathsome, Adj. ",ME,causing hatred or disgust; repulsive,"Hyenas are, generally, regarded as loathsome animals.",
+1204,"callous, Adj.",L,showing or having an insensitive and cruel disregard of others,His callous comments about the murder made me shiver.,
+1205,"luminosity, N",L,quality of giving off light; brightness,The sun's luminosity is what sustains life on earth.,
+1208,"exacerbate, V",L,"make a problem, a negative situation, or a negative feeling worse",The lockdown has exacerbated the problems of the poor.,
+1209,"capitulate, V",L,cease to resist an opponent or an unwelcome demand; yield,The Principal was forced to capitulate to the demand made by the students.,
+1210,"paediatrician, N",L,a medical practitioner specializing in children and their diseases; a child specialist,A visit to the paediatrician revealed that the child was suffering from a bad case of flu.,
+1211,"supplicant, N",L,"a person who asks for something in a humble way, especially from God or a powerful person",The supplicant's appeal to the judge was summarily rejected.,
+1213,"procrastinate, V",L,delay or postpone; to put off doing something,"If I had not procrastinated, I would have been well-prepared for the examination.",
+1214,"vociferous, Adj.",L,expressing vehement opinions; loud and forceful,The announcement was met by vociferous protests from the crowd.,
+1217,"memoir, N",Fr.,a historical account or biography; a written record,She published a short memoir of her deceased husband.,
+1219,"oblivious, Adj.",L,not aware of or concerned about what is happening around one,She was oblivious to the great political changes happening in her country.,
+1223,"strenuous, Adj.",L,requiring or using great effort or exertion,Mountain climbing is a strenuous activity.,
+1224,"intravenous, Adj.",ISV,"situated, performed, or occurring within or entering by way of a vein",Many hospitalised patients are administered intravenous drugs.,
+1225,"obstinacy, N",L,stubbornness; the quality of being inflexible,"Although the witness was grilled for hours, his obstinacy convinced the detectives that he was telling the truth.",
+1227,"perforate, V",L,pierce and make a hole or holes,Continuous use of headphones may perforate the eardrums and permanently damage our hearing ability.,
+1228,"inexorable, Adj.",L,"relentless; not to be persuaded, moved, or stopped",Nobody can reverse the inexorable passage of time.,
+1229,"tremulous, Adj. ",L,shaking or quivering slightly; nervous,She requested permission to enter the Headmaster's chamber in a tremulous voice.,
+1235,"cavernous, Adj.",L,"like a large cave in size, shape, or atmosphere; giving the impression of vast, dark depths","She looked around, feeling lonely and frightened in the cavernous hall.",
+1239,"congenial, Adj.",L,friendly and pleasant; making one feel happy and comfortable,Home-stays are becoming popular for their congenial atmosphere.,
+1241,"submersible, Adj.",L,designed to operate while under water,Unmanned submersible vehicles are used to explore the depths of the oceans.,
+1256,"horrendous, Adj.",L,"extremely unpleasant, horrifying, or terrible",He suffered horrendous injuries in the accident.,
+1258,"intercede, V",L,intervene on behalf of another,We frequently refer our problems to God in the hope that He incedes for us.,
+1261,"skirmish, N",Old Fr.,"an episode of irregular fighting, esp. between small or outlying part of armies",India and Pakistan have regular skirmishes at the LoC.,
+1265,"illicit, Adj. ",L,"forbidden by law, rules, or custom",The Italian Mafia are notorious for their illicit activities.,
+1266,"incite, V",L,encourage or whip up violent or unlawful behaviour,Some political leaders incite communal riots for personal benefits.,
+1269,"frenetic, Adj.",ME,fast and energetic in a rather wild and uncontrolled way,"There was a loud, frenetic banging at the door.",
+1274,"primordial, Adj.",L,existing at or from the beginning of time; basic and fundamental,All life forms have evolved from primordial organisms.,
+1287,"shroud, N",OE,a length of cloth in which a dead body is wrapped; a thing that covers or obscures something,A shroud of mist enveloped the entire hill.,
+1289,"annihilate, V",L,destroy or defeat completely; obliterate,The atom bomb annihilated most of Hiroshima.,
+1292,"anaesthesia, N",Gk.,artificially induced insensitivity to pain by administering drugs,Patients are rendered unconscious with the injection of anaesthesia before surgical operations.,
+1298,"efflorescence, N",L,the period when flowers start to appear on a plant; the production of a lot of high quality art; blossoming,One of the most satisfying activities is to watch the efflorescence of the plants that you have nurtured.,
+1299,"tuxedo, N",US,a formal suit worn by men for special occasions,"He looked incredibly dashing in his black tuxedo, as if he had just stepped out of a James Bond movie.",
+1304,"flabbergasted, Adj./V",Unknown,greatly surprised or astonished,She was flabbergasted by the unexpected news. ,
+1306,"ghastly, Adj. ",Germanic,causing great horror or fear; deathly white; extremely unwell,The murder of children is among the most ghastly crimes. ,
+1316,"ecclesiastical, Adj.",Gk.,relating to the Christian church or its clergy,Father Peter headed for the Kalimpong parish to fulfil his ecclesiastical duties. ,
+1319,"freckle, N",Old Norse,"a small patch of light brown colour on the skin, often becoming more pronounced through exposure to the sun.",She has a light sprinkling of freckles on her nose. ,
+1320,"forlorn, Adj.",Germanic,pitifully sad and abandoned or lonely; unlikely to succeed or be fulfilled,"The old, abandoned house had a forlorn appearance, with broken windows and overgrown weeds, evoking a sense of sadness and neglect.",
+1321,"garrulous, Adj.",L,"extremely talkative, especially on trivial matters",The garrulous old lady bored us for over an hour. ,
+1322,"gullible, Adj.",English,easily persuaded to believe something,The gullible public have been tricked into voting the same corrupt politician to power. ,
+1323,"irrepressible, Adj. ",L,not able to be controlled or restrained,Her irrepressible laughter echoed through the entire classroom. ,
+1326,"magnanimous, Adj.",L,"generous or forgiving, especially towards a rival or one less powerful","In a magnanimous gesture, the winner decided to donate his prize money to charity. ",
+1327,"mercenary, N",L,a professional soldier hired to serve in a foreign army,The rebel warlord had planned to seize power with the help of a group of mercenaries. ,
+1328,"patriarch, N",Gk.,male head of a family or tribe,The wise old patriarch's advice was heeded by all members of the tribe. ,
+1330,"zealous, Adj.",L,showing great energy or enthusiasm in pursuit of a cause or objective,He is a zealous supporter of animal rights. ,
+1332,"tequila, N",Mexican,a Mexican alcoholic spirit made from agave,It is unimaginable to visit Mexico and return without tasting a shot of tequila. ,
+1334,"tantrum, N",Unknown,"an†uncontrolled†outburst of anger and†frustration, typically in a young child",He has temper tantrums if he cannot get his own way.,
+1335,"discrepancy, N",L,an illogical or surprising lack of similarity between two or more facts,There is a discrepancy between your account and his. ,
+1336,"intrigue, V/N",L,arouse the curiosity or interest of; fascinate; make secret plans to do something illicit,I was intrigued by your question. ,
+1338,"siphon, V/N",Gk.,"draw or transfer over a period of time, illegally or unfairly; a tube used to convey liquid upwards to a reservoir",He has been siphoning public money into his personal account. ,
+1341,"insatiable, Adj.",L,appetite or desire that is impossible to satisfy,She has an insatiable hunger for success. ,
+1348,"crucible, N",L,"container for melting, heating or purifying substances; a situation or experience that serves as a severe test or trial",The crucible tipped and the mould filled with liquid metal.,
+1352,"aesthetic, Adj.",Gk.,concerned with beauty or the appreciation of beauty,The reflection of light on the mountains and the hills as the sun rises gives great aesthetic pleasure. ,
+1362,"ambulate, V",L,walk or move about,"After her recovery from a hip fracture, my mother can ambulate only with the support of a walker. ",
+1368,"messiah, N",Hebrew,"a leader regarded as the saviour of a particular country, group or cause ",Nelson Mandela is widely regarded as the messiah of South Africa. ,
+1374,"vermil/lion, N",L,a brilliant red pigment or colour,Married Indian women can be recognised by the vermilion in their head. ,
+1385,"arbitrator, N",L,an independent person or body officially appointed to settle a dispute,The United Nations acts as the arbitrator in most international disputes. ,
+1386,"aural, Adj.",L,related to the ear or the sense of hearing,The aural experience of the musical concert was truly remarkable. ,
+1407,"morphine, N",German,a drug obtained from opium and used medicinally to relieve pain,"After the surgery, the patient was administered morphine to relieve his pain. ",
+1421,"verbatim, Adv",L,word for word; in exactly the same words as were used originally,"He recited the passage verbatim, accurately reproducing every word from the original text.",
+1423,"antecedent, N",L,a thing that existed before another; a person's ancestors,The antecedent of the motorcycle was the bicycle. ,
+1434,"credence, N",L,belief in or acceptance of something as true,Her impeccable track record lends credence to her claim that she can deliver on her promise.,
+1435,"concur, V",L,be of the same opinion; agree,Everyone in the hall concurred with the decisions taken by the management.,
+1458,"baksheesh, N",Persian,"(in parts of Asia and North Africa) a small sum of money given as a tip, bribe or donation",The children smiled back and asked for baksheesh. ,
+1468,"fruition, N",L,the fulfilment of a plan or project,The completion of the building project has come to fruition rather sooner than expected. ,
+1469,"cringe, V",Germanic,bend one's head and body in fear,He cringed away from the blow. ,
+1470,"rhetoric, N",Gk.,"the art of effective speaking or writing, esp. using figures of speech",The audience was swayed to vote for the politician whose speech was full of persuasive rhetoric. ,
+1486,"collusion, N",L,secret or illegal cooperation or conspiracy in order to deceive others,The police were working in collusion with the smugglers of illegal goods. ,
+1495,"proliferate, V",English,increase rapidly in number; multiply,The number of vehicles on our roads have proliferated. ,
+1499,"punitive, Adj.",L,inflicting or intended as punishment,"Punitive action was taken against Indian wrestler, Vinesh Phogat for being overweight in her category. ",
+1502,"querulous, Adj.",L,habitually complaining,Her querulous remarks about the service in the hotel made everyone uncomfortable. ,
+1504,"recapitulate, V",L,summarize and state again the main points of ,"At the end of the meeting, the boss recapitulated the key points to ensure that everyone was on the same page. ",
+1506,"redemption, N",L,"the act of saving or being saved from sin, error, or evil","After years of making amends for his mistakes, he found a sense of redemption through his community service and personal growth. ",
+1507,"redundant, Adj. ",L,no longer needed or not useful anymore,It is believed that Artificial Intelligence will render many jobs redundant. ,
+1515,"renunciation, N",L,"the formal rejection of something, typically a belief, claim, or course of action",Lord Buddha's renunciation of the worldly life led to his attainment of nirvana. ,
+1516,"balaclava, N",English,a close-fitting garment covering the head and neck except parts of the face,It was impossible to recognise the robbers since they were wearing balaclavas. ,
+1518,"reprieve, V/N",L,cancel or postpone the punishment of someone; abandon or postpone plans to close or abolish something,Prisoners facing the death sentence were granted a reprieve by the new regime.,
+1520,"requisite, Adj./N",L,made necessary by particular circumstances or regulations,The application will not be processed until the requisite fee is paid. ,
+1524,"resuscitate, V",L,revive someone from unconsciousness; make something active again,The medical staff tried to resuscitate the victim of the accident. ,
+1530,"Sagittarius, N",L,the ninth sign of the zodiac; the Archer,I'm a Sagittarius since I was born on 19th December. ,
+1535,"statutory, Adj. ",L ,"required, permitted, or enacted by law",All tobacco and alcoholic products come with a clear statutory warning. ,
+1544,"vehemently, Adv. ",L,"in a forceful, passionate, or intense manner; with great feeling",He vehemently denied his involvement in the crime. ,
+1545,"vendetta, N",L,a long and bitter conflict with a desire for revenge,The ongoing vendetta between the two families has lasted for generations. ,
+1546,"veracity, N",L,conformity to facts; accuracy,The veracity of his statements could not be established. ,
+1550,"virulent, Adj. ",L,extremely harmful disease or poison; highly infectious,A virulent strain of virus causes severe illness. ,
+1552,"vogue, N/Adj.",Italian,the prevailing fashion or style at a particular time; popular,The vogue is to make realistic films. ,
+1553,"waltz, N/V",German,a dance performed by a couple who turn rhythmically round and round,The waltz performed by the couple was appreciated by all who watched. ,
+1560,"physiotherapy, N",Gk.,"treatment of disease, injury, or deformity by massage and exercise","After surgery, she attended regular physiotherapy sessions to regain strength and mobility in her injured leg. ",
+1564,"perplex, V",L,make someone feel completely puzzled,I was completely perplexed by the complicated Mathematics problem. ,
+1565,"perpetuity, N",L,the state or quality of lasting forever,The land was granted to the trust in perpetuity ensuring that it would remain a public space for generations. ,
+1572,"percolate, V",L,filter gradually through a porous surface (liquid or gas); spread gradually,Excitement started to percolate among the students as the big event drew closer. ,
+1574,"penance, N",L,punishment inflicted on oneself as an expression of repentance for wrongdoing,"She fasted for several days as a form of penance, hoping to find spiritual cleansing and forgiveness.",
+1578,"palpable, Adj. ",L,of a feeling or atmosphere that is plainly noticeable,There was a palpable sense of loss when the visionary leader passed away. ,
+1579,"parenthesis, N",Gk.,"word or phrase inserted in a sentence using brackets, dashes or commas","In her manuscript, she included a parenthesis to clarify the technical term for her readers.",
+1586,"nondescript, Adj./N ",L,lacking distinctive or interesting features or characteristics,The building was so nondescript that I walked past it twice without realising it was the one I was looking for.,
+1587,"nonchalant, Adj. ",Fr.,"casual, calm and relaxed manner; not displaying enthusiasm ","Despite the chaos around him, he remained nonchalant, casually sipping his coffee as if nothing unusual was happening.",
+1588,"munificent, Adj.",L,displaying great generosity,The billionaire's munificent donation helped fund the construction of several new schools in underprivileged areas.,
+1591,"legion, N/ Adj.",L,a division in the ancient Roman army; a vast number of people or things,Legions of photographers and TV cameramen surrounded the celebrity. ,
+1598,"irrefutable, Adj. ",L,impossible to deny or disprove,He was sentenced to imprisonment in the face of the irrefutable evidence that was produced in court. ,
+1604,"insinuate, V",L,suggest or hint in an indirect and unpleasant way,She tried to insinuate that he was responsible for the mistake without directly accusing him.,
+1610,"gruelling, Adj. ",English,extremely tiring and demanding,The Tour de France is a gruelling cycle race. ,
+1614,"gibberish, N",English,meaningless speech or writing; nonsense,"For the untrained, computer programming is just gibberish. ",
+1616,"gangrene, N/V",Gk.,localised death and decomposition of body tissue,The leg had to be amputated as gangrene had set in. ,
+1618,"forbearance, N",L,patient self-control; tolerance,"The manager showed remarkable forbearance, patiently working with the team to resolve the issues without losing his temper.",
+1624,"fallible, Adj.",L,capable of making mistakes or being wrong,"As humans, we are all fallible, prone to errors and misjudgments despite our best efforts.",
+1626,"expedite, V",L,make an action or process happen sooner or be accomplished more quickly,"To ensure the project stays on schedule, we need to expedite the approval process.",
+1627,"exonerate, V",L,(of an official body) clear someone from blame for a fault or wrongdoing,"The new evidence helped to exonerate the wrongly accused man, proving his innocence beyond doubt.",
+1632,"eulogy, N",Gk.,speech or piece of writing that praises someone or something highly,"She delivered a heartfelt eulogy at her grandmotherís funeral, sharing memories and celebrating her life.",
+1637,"elucidate, V",L,make something clear; explain,The professor used diagrams and examples to elucidate the complex theory for his students.,
+1638,"effusive, Adj. ",L,"showing or expressing gratitude, pleasure, or approval in an unrestrained manner","She was effusive in her praise, thanking everyone for their hard work and dedication. ",
+1649,"contravene, V",L,"offend against the prohibition or order of a law, treaty or code of conduct",His position in the company was terminated when it was found that he had contravened the terms of the contract. ,
+1650,"conundrum, N",Unknown,a confusing and difficult problem or question,The team faced a conundrum when they realized that their plan wouldnít work.,
+1655,"coterie, N",German,a small group of people with shared interests or tastes,He is surrounded by a coterie of friends and advisors. ,
+1656,"cumbersome, Adj.",English,large or heavy and difficult to carry or use; slow or complicated,The large and cumbersome equipment made it difficult to manoeuvre through the narrow corridor. ,
+1665,"squirm, V/N",English,"wriggle or twist the body from side to side, esp. as a result of nervousness or discomfort","The child squirmed in his seat, unable to sit still during the long lecture. ",
+1679,"attrition, N",L,the process of wearing away or weakening through sustained attack or pressure,The company faced significant attrition with many employees leaving for better opportunities elsewhere. ,
+1682,"armistice, N",L,an agreement made by opposing sides in a war to stop fighting; a truce,An armistice was signed to end the hostilities and to pave the way for peaceful negotiations. ,
+1683,"archetype, N",Gk.,a typical example of a certain person or thing,The villainous character in the film served  as the archetype of greed and corruption.,
+1686,"aphelion, N",Gk.,"the point in the orbit of a planet, asteriod, or comet at which it is furthest from the sun","The Earth is farthest from the Sun at aphelion, which occurs once every year during summer in the Northern Hemisphere.",
+1687,"anorexia, N",Gk.,eating disorder in which people weigh less than is healthy,Her rigid dieting in order to control her weight caused her to suffer from anorexia. ,
+1692,"alleviate, V",L,"make suffering, deficiency or a problem less severe",The doctor prescribed medication to alleviate the patientís pain.,
+1702,"abyss, N",Gk.,a deep or seemingly bottomless space; profound difference between people,"As I looked into the dark abyss below from the top of the cliff, I felt dizzy. ",
+1704,"abrasion, N",L,the process of scraping or wearing something away; an area damaged by scraping,I got some abrasions on my knee and elbow when I fell from my motorcycle. ,
+1707,"ruffian, N",Italian,a violent criminal or troublemaker,The town was plagued by a group of ruffians who roamed the streets causing disturbances and committing petty crimes.,
+1719,"cessation, N",L,the fact or process of ending or being brought to an end,The signing of the peace treaty resulted in a cessation of violence between the warring countries. ,
+1729,"pharmaceutical, Adj. ",Gk.,"relating to medicinal drugs, or their preparation, use, or sale",Some pharmaceutical companies made a lot of money by selling the Covid vaccine. ,
+1739,"orthopaedic, Adj. ",Fr.,branch of medicine concerned with problems of the skeleton and associated structures,I visited an orthopaedic surgeon when I broke my hand. ,
+1755,"ulterior, Adj.",L,intentionally hidden; existing beyond what is obvious or admitted,She had some unterior motive to make the generous donation.,
+1758,"transience, N",L,the state or fact of lasting only for a short time,"If we can understand the transience of life, we might be able to appreciate it better. ",
+1760,"tarpaulin, N",English,heavy-duty waterproof cloth,Tarpaulin sheets were distributed to the families affected by the landslide. ,
+1761,"tambourine, N",Fr.,"a percussion instrument with metal discs in slots, played by being shaken",The only musical instrument accompanying the song that they sang was a tambourine. ,
+1765,"sorcery, N",L,"use of magic, esp. black magic; witchcraft","In the ancient tale, the hero had to confront a witch who controlled the kingdom using sorcery. ",
+1766,"sinusitis, N",English,inflammation of a nasal sinus,A persistent headache and nasal congestion could be the symptoms of sinusitis. ,
+1767,"satchel, N",L,a bag carried on the shoulder by a long strap and closed by a flap,He slung the satchel full of notebooks over his shoulder. ,
+1775,"paranoia, N",Gk.,"unjustified suspicion and mistrust of other people; unwarranted belief that one is being persecuted, harassed, or betrayed by others",His constant checking of the locks and the feeling that someone was stalking him were signs of severe paranoia. ,
+1783,"inscrutable, Adj. ",L,impossible to understand or interpret,Her expression remained inscrutable making it impossible to tell whether she was pleased or disappointed. ,
+1799,"jeopardy, N",Old Fr.,"danger of loss, harm, or failure",The decision to cut funding for the project put its future in jeopardy. ,
+1803,"holistic, Adj. ",English,the belief that the parts of something are interconnected and can be explained by reference to the whole,"Education should be holistic addressing not only academic skills but also social, emotional, and physical development. ",
+1804,"alcove, N",Arabic,a recess/hollow in the wall of a room or garden,"The cozy alcove, with a comfortable chair and a small bookshelf, was the perfect spot for reading peacefully. ",
+1805,"misogyny, N",Gk.,"dislike of, contempt for, or ingrained prejudice against women",The company faced backlash for misogyny after reports of discriminatory behaviour and derogatory comments about female employees. ,
+1806,"jargon, N",Old Fr./It.,special words or expressions of a profession that are difficult for others; a gem,"The doctors conversed with each other in medical jargon, leaving the patient wondering about his condition. ",
+1808,"squalid, Adj.",L,place that is extremely dirty and unpleasant,He had to spend time in the squalid and over-crowded prison. ,
+1811,"impetuous, Adj. ",L,acting or done quickly and without thought or care,His impetuous decision to quit his job without a backup plan left him scrambling to find new employment. ,
+1812,"poise, N/V",L,graceful and elegant bearing in a person; be balanced or suspended; be ready and prepared,"Despite the challenging questions, the spokesman replied with remarkable poise. ",
+1813,"holster, N/V",Dutch,"a holder for carrying a gun, typically made of leather",The final thing he does before leaving the house for work is to slide his handgun into the holster. ,
+1814,"Sphinx, N",Gk.,"A legendary figure with the body of a lion, wings of a bird, and the head of a human",The Great Sphinx of Giza has stood as a symbol of ancient Egypt.  ,
+1816,"jacuzzi, N",Italian,a large bath with a system of underwater jets of water to massage the body,"They enjoyed the warm, bubbling water of the jacuzzi in the hotel after a long day of sightseeing.",
+1819,"cleaver, N",OE,"tool with a heavy, broad blade used by butchers for chopping meat",The chef used a heavy cleaver to chop through the dense bones. ,
+1839,"pneumatic, Adj./N",Gk.,containing or operated by air or gas under pressure,Vehicles are fitted with pneumatic tyres. ,
+1850,"writhing, Adj./V",L,"making twisting, squirming movements","The injured player lay on the ground, writhing in agony. ",
+1851,"chasten, V",L,to correct by punishment or suffering; to cause to be more humble or restrained,He was chastened by the heavy loss in the election. ,
+1852,"peremptory, Adj. ",L,insisting on immediate attention or obedience; not open to appeal or challenge (law),The officer gave peremptory orders to follow his instructions. ,
+1854,"noisome, Adj.",English,having an extremely offensive smell; very disagreeable or unpleasant,The uncleared garbage heap let out a noisome smell that made it difficult to breathe. ,
+1855,"abomination, N",L,a thing that causes disgust or loathing; a feeling of hatred,The dictator's cruelty was seen as an abomination by the international community. ,
+1858,"epitome, N",Gk.,a person or thing that is a perfect example of a particular quality or type,She is the epitome of elegance and good taste. ,
+1863,"rebuff, V/N",Italian,reject someone or something in an abrupt and rude manner,I was rebuffed when I requested my teacher for permission to go out. ,
+1864,"aqueous, Adj. ",L,of or containing water; watery,The chemicals were carefully mixed in an aqueous solution.,
+1868,"oesophagus, N",Gk.,part of the alimentary canal which connects the throat to the stomach; food pipe,The surgeon carefully examined the oesophagus to determine the cause of the patient's swallowing difficulties. ,
+1872,"imperceptible, Adj. ",L,"so slight, gradual, or subtle as not to be perceived",The whisper was so soft that it was imperceptible in the noisy room. ,
+1880,"impudent, Adj. ",L,not showing due respect for another person; insolent,The impudent student was suspended from attending school for a week. ,
+1886,"endogenous, Adj. ",Gk.,having an internal cause or origin; growing from within an organism,Endogenous factors such as genetic mutations and hormonal changes are the cause of some diseases. ,
+1895,"variegated, Adj. ",L,"exhibiting different colours, esp. as irregular patches or streaks; marked by variety",The garden was a stunning display of variegated flowers. ,
+1902,"precision, N",L,"the quality, condition, or fact of being exact and accurate",The surgeon's precision was crucial during the delicate operation. ,
+1913,"diabolical, Adj.",L,"characteristic of the Devil, or so evil as to be suggestive of the Devil",Villains in most movies are portrayed as diabolical characters. ,
+1919,"slothful, Adj.",ME,lazy,He is so slothful that he does not leave the bed berore 10am. ,
+1920,"sleuth, N/V",Old Norse,a person who investigates crimes; a detective,The sleuths pieced together clues from the crime scene to solve the mysterious case. ,
+1924,"kiln, N",L,"a furnace or oven for burning, baking, drying",The brick kiln near our village has been shifted to a new location. ,
+1930,"calamitous, Adj. ",L,involving disaster; catastrophic; tragic,The calamitous storm caused widespread destruction.,
+1938,"contiguous, Adj.  ",L,sharing a common border; touching,"Bhutan, Nepal, Pakistan, Bangladesh, Myanmar are contiguous countries of India. ",
+1942,"perpetrator, N",L,"a person who carries out a harmful, illegal, or immoral act",The perpetrators of this horrific crime must be brought to justice. ,
+1958,"incubate, V",L,to sit on eggs to hatch them by the warmth of the body,The bird stayed close to her nest to incubate the eggs. ,
+1959,"flaunt, V/N",Unknown,display something to show off; to draw attention to,Mukesh Ambani flaunted his wealth at the celebations of his son's wedding. ,
+1963,"notch, N/V",Old Fr.,an indentation or incision on an edge or surface,He tightened his belt an extra notch. ,
+1964,"ludicrous, Adj.",L,"so foolish, unreasonable, or out of place as to be amusing",She made a ludicrous claim that she could run a marathon without training.,
+1971,"glutinous, Adj. ",L,like glue in texture; sticky,People in SE Asia consume glutinous rice. ,
+1995,"trudge, V/N",Unknown,walk slowly and with heavy steps; a difficult walk,She trudged up the stairs carrying the heavy suitcase. ,
+1999,"concoction, N",L,a mixture of various ingredients or elements,She added a unique concoction of spices to the dish that she was preparing. ,
+2003,"cadre, N",L,a small group of people chosen and trained for a particular purpose,The party is led by a cadre of experienced politicians. ,
+2005,"ember, N",Germanic,"a small, glowing piece of coal or wood left in a dying fire",Only a few embers glowed faintly in the fireplace. ,
+2006,"morsel, N",L, a small piece or bite of food; a small amount of something,She ate the last morsel of cake on her plate. ,
+2012,"hoarse, Adj.",OE,"rough, scratchy, or strained voice, usually due to illness or overuse",She was hoarse after cheering loudly at the football match. ,
+2013,"lounge, N/V",L,"a comfortable area for sitting and relaxing; to lie, sit, or stand in a relaxed, lazy way",They waited in the airport lounge before boarding the flight.,
+2014,"armour, N/V",Old Fr.,"protective covering for the body or for vehicles, tanks, etc",The knight wore a suit of armour into battle. ,
+2017,"detour, N",Fr.,"a different route taken to avoid a problem, obstacle, or blockage on the usual path",We had to take a detour because the main road was closed due to a landslide. ,
+2021,"audacious, Adj. ",L,"bold,daring or fearless ",Climbing the mountain in winter was an audacious plan. ,
+2022,"etch, N/V",Dutch,"to cut, carve, or engrave a design onto a surface",The names of the fallen soldiers were etched on the memorial stone. ,
+2023,"guzzle, V",Old Fr.,to drink or eat something quickly and greedily,He guzzled down two bottles of beer in one go. ,
+2026,"foetus, N",L,a developing baby inside the womb,Doctors monitor the growth of the foetus during pregnancy. ,
+2027,"hallucinate, V",Gk.,"to see, hear, feel, or smell something  that is not really there ","After staying awake for three nights, he began to hallucinate and see shapes in the air. ",
+2029,"equipoise, N",English,"a state of balance or equality between opposing forces, elements, or influences",She maintained an equipoise of mind despite the stressful situation. ,
+2040,"clamour, N",ME,noisy shouting; a loud continuous noise,The children were clamouring for attention from their teacher. ,
+2042,"compunction, N",L,"a feeling of guilt, regret, or uneasiness after doing something wrong",He felt no compunction about lying to get the job.,
+2044,"elixir, N",ME,a magical or medicinal potion,The news that her son had landed a well-paid job worked like an elixir on the poor and sick mother. ,
+2047,"extol, V",L,praise enthusiastically,"Teachers very often extol the virtues of honesty, hardwork and discipline to their students. ",
+2053,"humongous, Adj.",English,huge; enormous,The children were amazed by the humongous cake at the birthday party. ,
+2055,"larceny, N",Gk.,the unlawful taking of someone else's property; theft,The shoplifter was arrested and charged with larceny. ,
+2058,"obelisk, N",Gk.,a tapering four-sided stone pillar that ends in a pyramid-shaped top,The obelisk in honour of the fallen soldiers is a major landmark of our town. ,
+2061,"affinity, N",L,"natural liking, attraction, or connection to someone or something",She has a strong affinity for music and she spends hours playing the piano. ,
+2062,"aphorism, N",Gk.,"a short, clever saying that expresses a general truth",The old aphorism 'actions speak louder than words' is still true today. ,
+2063,"verdant, Adj. ",L,"green with fresh grass, plants or vegetation",We hiked through the verdant hills of the Sandakphu range. ,
+2065,"ideology, N",Gk. ,"set of ideas, beliefs, or principles that guides the way people think, or behave",Democracy is based on the ideology of equality and freedom. ,
+2066,"incumbent, N/Adj.",L,the person currently holding a position or office; necessary or obligatory,The incumbent President is running for re-election. ,
+2069,"venerate, V",L,"to regard someone or something with great respect, admiration, or reverence",The entire community venerted the saint for his wisdom and lifelong service to the poor. ,
+2073,"rarefied, Adj. ",L,"Thin or less dense, often referring to air at high altitudes",Mountaineers struggle to breathe in the rarefied air of the Himalayas. ,
+2076,"charade, N",Fr.,Something that pretends to be true but is actually false or deceptive,The meeting was a charade to make it look like they cared about the issue. ,
+2077,"arbiter, N",L,"a person who has the power to settle disputes, make decisions, or judge what is right",The committee serves as the arbiter between the conflicting parties. ,
